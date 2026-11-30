@@ -15,7 +15,7 @@
 .cove-collection-nav{display:flex;flex-wrap:wrap;gap:.55rem 1.1rem;margin:1rem 0 1.75rem}
 .cove-catalog-group{margin-block:1.75rem;scroll-margin-top:8rem}
 .cove-catalog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px}
-.cove-catalog-grid .download-card{scroll-margin-top:8rem;padding:12px;border-radius:10px;min-width:0}
+.cove-catalog-grid .download-card{padding:12px;border-radius:10px;min-width:0}
 .cove-catalog-grid .cove-preview-trigger img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#f4efe6;border-radius:7px}
 .cove-catalog-grid .download-card h3{font-size:1.22rem;margin:.65rem 0 .25rem}
 .cove-catalog-grid .download-card p{font-size:.9rem;margin:.3rem 0}
@@ -91,7 +91,7 @@
 <body class="bookshop-studio workshop-inner covescapes-page"><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="wordmark" href="./"><span class="mark" aria-hidden="true"><span></span><i></i><i></i><i></i></span><span>Open Theory Cove</span></a>
-  <nav aria-label="Main navigation"><a href="covescapes.html">CoveScapes</a><a href="digital-downloads.html">Free Digital Downloads</a><a href="books.html">Books</a><a href="journals.html">Journals</a><a href="genealogy.html">Genealogy</a><a href="planners-logbooks.html">Planners &amp; Logbooks</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><a class="studio-facebook" href="https://www.facebook.com/profile.php?id=61573555714643" aria-label="Open Theory Cove on Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12a12 12 0 1 0-13.875 11.855v-8.387H7.078V12h3.047V9.356c0-3.007 1.792-4.669 4.533-4.669 1.313 0 2.686.235 2.686.235v2.953h-1.513c-1.49 0-1.956.925-1.956 1.875V12h3.328l-.532 3.468h-2.796v8.387A12.003 12.003 0 0 0 24 12z"/></svg></a></nav>
+  <nav aria-label="Main navigation"><a href="covescapes.html">CoveScapes</a><a href="digital-downloads.html">Free Digital Downloads</a><a href="books.html">Books</a><a href="journals.html">Journals</a><a href="genealogy.html">Genealogy</a><a href="planners-logbooks.html">Planners &amp; Logbooks</a><a href="contact.html">Contact</a><a class="studio-facebook" href="https://www.facebook.com/profile.php?id=61573555714643" aria-label="Open Theory Cove on Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12a12 12 0 1 0-13.875 11.855v-8.387H7.078V12h3.047V9.356c0-3.007 1.792-4.669 4.533-4.669 1.313 0 2.686.235 2.686.235v2.953h-1.513c-1.49 0-1.956.925-1.956 1.875V12h3.328l-.532 3.468h-2.796v8.387A12.003 12.003 0 0 0 24 12z"/></svg></a></nav>
 </header>
 
 <main id="main">
@@ -112,27 +112,64 @@
 <div class="cove-catalog-divider" aria-hidden="true"><span>∿</span></div>
 <p class="cove-catalog-preview-tip"><strong>Click any thumbnail for a larger preview.</strong></p>
 <div class="cove-catalog-layout">
-<nav class="cove-collection-nav" aria-label="Shop CoveScapes collections on Payhip">
-<a href="https://payhip.com/OpenTheoryCove/collection/all">All CoveScapes</a>
-<a href="https://payhip.com/OpenTheoryCove/collection/art-colorful-designs">Art &amp; Colorful Designs</a>
-<a href="https://payhip.com/OpenTheoryCove/collection/cats-felines">Cats &amp; Felines</a>
-<a href="https://payhip.com/OpenTheoryCove/collection/cozy-seasonal">Cozy &amp; Seasonal</a>
-<a href="https://payhip.com/OpenTheoryCove/collection/fantasy-gothic">Fantasy &amp; Gothic</a>
-<a href="https://payhip.com/OpenTheoryCove/collection/industrial-steampunk">Industrial &amp; Steampunk</a>
-<a href="https://payhip.com/OpenTheoryCove/collection/lakes-coastal-living">Lakes &amp; Coastal Living</a>
-<a href="https://payhip.com/OpenTheoryCove/collection/music-entertainment">Music &amp; Entertainment</a>
-<a href="https://payhip.com/OpenTheoryCove/collection/sealife">Ocean &amp; Marine Life</a>
-<a href="https://payhip.com/OpenTheoryCove/collection/professions">Professions &amp; Occupations</a>
-<a href="https://payhip.com/OpenTheoryCove/collection/wildlife">Wildlife &amp; Wilderness</a>
-</nav>
+<nav class="cove-collection-nav" aria-label="Browse CoveScapes collections"><a href="#imagined">Art, Fantasy & Technology</a><a href="#gothic">Gothic & Cozy</a><a href="#professions">Professions</a><a href="#water">Water & Coast</a><a href="#wildlife">Wildlife & Wilderness</a></nav>
 <div class="cove-catalog-collections">
-<section class="cove-catalog-group" aria-labelledby="cove-all-title">
-<h2 id="cove-all-title">All CoveScapes</h2>
+<section id="imagined" class="cove-catalog-group" aria-labelledby="imagined-title">
+<h2 id="imagined-title">Artistic, Fantasy &amp; Tech Browser Start Pages</h2>
 <div class="cove-catalog-grid">
-<article class="download-card" id="imagined">
+<article class="download-card">
 <button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: After Hours Code"><img loading="lazy" src="/assets/after-hours-code-christmas-gift-revised.webp" alt="After Hours Code Christmas gift preview" width="1350" height="900" decoding="async"></button>
 <h3><a href="after-hours-code.html">After Hours Code</a></h3><p>A late-night coding studio.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="after-hours-code.html" aria-label="Details for After Hours Code">Details</a></div></article>
-<article class="download-card" id="wildlife">
+<article class="download-card">
+<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Gilded Orrery"><img loading="lazy" src="/assets/gilded-orrery-christmas-gift.webp" alt="Gilded Orrery Christmas gift preview" width="1350" height="900" decoding="async"></button>
+<h3><a href="gilded-orrery.html">Gilded Orrery</a></h3><p>Brass instruments in an Art Nouveau observatory.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="gilded-orrery.html" aria-label="Details for Gilded Orrery">Details</a></div></article>
+<article class="download-card">
+<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Iron &amp; Ember"><img loading="lazy" src="/assets/iron-and-ember-christmas-workshop.webp" alt="Iron &amp; Ember Christmas gift preview" width="1536" height="1024" decoding="async"></button>
+<h3><a href="iron-and-ember.html">Iron &amp; Ember</a></h3><p>An amber-lit industrial salvage yard. <strong>$10.00</strong></p><div class="product-actions"><a class="button button-outline cove-details-button" href="iron-and-ember.html" aria-label="Details for Iron &amp; Ember">Details</a></div></article>
+<article class="download-card">
+<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Lantern Rooftops"><img loading="lazy" src="/assets/lantern-rooftops-christmas-laptop.webp" alt="Lantern Rooftops Christmas gift preview" width="1536" height="1024" decoding="async"></button>
+<h3><a href="lantern-rooftops.html">Lantern Rooftops</a></h3><p>A rain-slick city lit by red lanterns. <strong>$10.00</strong></p><div class="product-actions"><a class="button button-outline cove-details-button" href="lantern-rooftops.html" aria-label="Details for Lantern Rooftops">Details</a></div></article>
+<article class="download-card">
+<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Prism Downpour"><img loading="lazy" src="/assets/prism-downpour-christmas-listing.webp" alt="Prism Downpour Christmas gift preview" width="1350" height="900" decoding="async"></button>
+<h3><a href="prism-downpour.html">Prism Downpour</a></h3><p>A city umbrella in a burst of color.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="prism-downpour.html" aria-label="Details for Prism Downpour">Details</a></div></article>
+<article class="download-card">
+<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Rose Orbit"><img loading="lazy" src="/assets/rose-orbit-christmas-listing.webp" alt="Rose Orbit Christmas gift preview" width="1350" height="900"></button>
+<h3><a href="rose-orbit.html">Rose Orbit</a></h3><p>A rose-covered observatory on a pink planet.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="rose-orbit.html" aria-label="Details for Rose Orbit">Details</a></div></article>
+<article class="download-card">
+<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Skywoven Meadow"><img loading="lazy" src="/assets/skywoven-meadow-christmas-listing.webp" alt="Skywoven Meadow Christmas gift preview" width="1350" height="900" decoding="async"></button>
+<h3><a href="skywoven-meadow.html">Skywoven Meadow</a></h3><p>A golden meadow under a ribboned sky.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="skywoven-meadow.html" aria-label="Details for Skywoven Meadow">Details</a></div></article>
+</div></section>
+<section id="gothic" class="cove-catalog-group" aria-labelledby="gothic-title">
+<h2 id="gothic-title">Gothic, Black Cat &amp; Cozy Browser Homepages</h2>
+<div class="cove-catalog-grid">
+<article class="download-card"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Midnight Whiskers"><img loading="lazy" src="/assets/midnight-whiskers-holiday-gift.webp" alt="Midnight Whiskers Christmas gift preview" width="1536" height="1024" decoding="async"></button><h3><a href="midnight-whiskers.html">Midnight Whiskers</a></h3><p>A black kitten in a cozy room. <strong>$10.00</strong></p><div class="product-actions"><a class="button button-outline cove-details-button" href="midnight-whiskers.html" aria-label="Details for Midnight Whiskers">Details</a></div></article>
+<article class="download-card"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Moonlit Creator’s Haven"><img loading="lazy" src="/assets/moonlit-creators-haven-christmas-gift.webp" alt="Moonlit Creator’s Haven Christmas gift preview" width="1350" height="900" decoding="async"></button><h3><a href="moonlit-creators-haven.html">Moonlit Creator’s Haven</a></h3><p>A gothic studio by moonlight.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="moonlit-creators-haven.html" aria-label="Details for Moonlit Creator’s Haven">Details</a></div></article>
+<article class="download-card"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Ravenhold"><img loading="lazy" src="/assets/ravenhold-holiday-listing.svg" alt="Ravenhold Christmas mockup showing the actual browser homepage"></button><h3><a href="ravenhold.html">Ravenhold</a></h3><p>Victorian gothic art and a raven portrait.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="ravenhold.html" aria-label="Details for Ravenhold">Details</a></div></article>
+<article class="download-card">
+<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Snowlight Nook"><img loading="lazy" src="/assets/snowlight-nook-christmas-listing.webp" alt="Snowlight Nook Christmas gift preview" width="1350" height="900" decoding="async"></button>
+<h3><a href="snowlight-nook.html">Snowlight Nook</a></h3><p>A cat in a snowy conservatory.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="snowlight-nook.html" aria-label="Details for Snowlight Nook">Details</a></div></article>
+</div></section>
+<section id="professions" class="cove-catalog-group" aria-labelledby="professions-title">
+<h2 id="professions-title">Browser Start Pages for Firefighters &amp; Other Professions</h2>
+<div class="cove-catalog-grid">
+<article class="download-card"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Ember Watch"><img loading="lazy" src="/assets/ember-watch-christmas-gift.webp?v=d19146c4" alt="Ember Watch Christmas browser homepage preview"></button><h3><a href="ember-watch.html">Ember Watch</a></h3><p>Firehouse artwork and a firefighter portrait.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="ember-watch.html" aria-label="Details for Ember Watch">Details</a></div></article>
+</div></section>
+<section id="water" class="cove-catalog-group" aria-labelledby="water-title">
+<h2 id="water-title">Ocean, Lake &amp; Coastal Browser Homepages</h2>
+<div class="cove-catalog-grid">
+<article class="download-card"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Lake House at Sunset"><img loading="lazy" src="/assets/lake-house-at-sunset-christmas-gift.webp" alt="Lake House at Sunset Christmas gift preview" width="1350" height="900" decoding="async"></button><h3><a href="lake-house-at-sunset.html">Lake House at Sunset</a></h3><p>A lakeside cabin at sunset.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="lake-house-at-sunset.html" aria-label="Details for Lake House at Sunset">Details</a></div></article>
+<article class="download-card">
+<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Moonglass Flats"><img loading="lazy" src="/assets/moonglass-flats-holiday-gift.webp" alt="Moonglass Flats Christmas gift preview" width="1536" height="1024" decoding="async"></button>
+<h3><a href="moonglass-flats.html">Moonglass Flats</a></h3><p>Moonlit salt flats and distant mountains. <strong>$10.00</strong></p><div class="product-actions"><a class="button button-outline cove-details-button" href="moonglass-flats.html" aria-label="Details for Moonglass Flats">Details</a></div></article>
+<article class="download-card"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Sea Turtle Sanctuary"><img loading="lazy" src="/assets/sea-turtle-sanctuary-christmas-gift.webp" alt="Sea Turtle Sanctuary Christmas gift preview" width="1350" height="900" decoding="async"></button><h3><a href="sea-turtle-sanctuary.html">Sea Turtle Sanctuary</a></h3><p>A sea turtle in a tropical underwater scene.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="sea-turtle-sanctuary.html" aria-label="Details for Sea Turtle Sanctuary">Details</a></div></article>
+<article class="download-card">
+<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Sunburst Reef"><img loading="lazy" src="/assets/sunburst-reef-christmas-listing.webp" alt="Sunburst Reef Christmas gift preview" width="1350" height="900" decoding="async"></button>
+<h3><a href="sunburst-reef.html">Sunburst Reef</a></h3><p>A sunlit coral reef.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="sunburst-reef.html" aria-label="Details for Sunburst Reef">Details</a></div></article>
+</div></section>
+<section id="wildlife" class="cove-catalog-group" aria-labelledby="wildlife-title">
+<h2 id="wildlife-title">Wildlife &amp; Mountain Browser Homepages</h2>
+<div class="cove-catalog-grid">
+<article class="download-card">
 <button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Aurora Ridge"><img loading="lazy" src="/assets/aurora-ridge-holiday-listing.svg" alt="Aurora Ridge Christmas gift preview" width="1536" height="1024"></button>
 <h3><a href="aurora-ridge.html">Aurora Ridge</a></h3><p>A silver wolf under the northern lights.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="aurora-ridge.html" aria-label="Details for Aurora Ridge">Details</a></div></article>
 <article class="download-card">
@@ -147,48 +184,15 @@
 <article class="download-card">
 <button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Elephant Haven"><img loading="lazy" src="/assets/elephant-haven-christmas-gift.webp" alt="Elephant Haven Christmas gift preview" width="1350" height="900" decoding="async"></button>
 <h3><a href="elephant-haven.html">Elephant Haven</a></h3><p>Elephants on the savannah.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="elephant-haven.html" aria-label="Details for Elephant Haven">Details</a></div></article>
-<article class="download-card" id="professions"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Ember Watch"><img loading="lazy" src="/assets/ember-watch-christmas-gift.webp?v=d19146c4" alt="Ember Watch Christmas browser homepage preview"></button><h3><a href="ember-watch.html">Ember Watch</a></h3><p>Firehouse artwork and a firefighter portrait.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="ember-watch.html" aria-label="Details for Ember Watch">Details</a></div></article>
-<article class="download-card">
-<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Gilded Orrery"><img loading="lazy" src="/assets/gilded-orrery-christmas-gift.webp" alt="Gilded Orrery Christmas gift preview" width="1350" height="900" decoding="async"></button>
-<h3><a href="gilded-orrery.html">Gilded Orrery</a></h3><p>Brass instruments in an Art Nouveau observatory.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="gilded-orrery.html" aria-label="Details for Gilded Orrery">Details</a></div></article>
 <article class="download-card">
 <button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Hippo Dawn"><img loading="lazy" src="/assets/hippo-dawn-holiday-gift.webp" alt="Hippo Dawn Christmas gift preview" width="1500" height="1000" decoding="async"></button>
 <h3><a href="hippo-dawn.html">Hippo Dawn</a></h3><p>A hippo at sunrise.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="hippo-dawn.html" aria-label="Details for Hippo Dawn">Details</a></div></article>
 <article class="download-card">
-<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Iron &amp; Ember"><img loading="lazy" src="/assets/iron-and-ember-christmas-workshop.webp" alt="Iron &amp; Ember Christmas gift preview" width="1536" height="1024" decoding="async"></button>
-<h3><a href="iron-and-ember.html">Iron &amp; Ember</a></h3><p>An amber-lit industrial salvage yard. <strong>$10.00</strong></p><div class="product-actions"><a class="button button-outline cove-details-button" href="iron-and-ember.html" aria-label="Details for Iron &amp; Ember">Details</a></div></article>
-<article class="download-card" id="water"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Lake House at Sunset"><img loading="lazy" src="/assets/lake-house-at-sunset-christmas-gift.webp" alt="Lake House at Sunset Christmas gift preview" width="1350" height="900" decoding="async"></button><h3><a href="lake-house-at-sunset.html">Lake House at Sunset</a></h3><p>A lakeside cabin at sunset.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="lake-house-at-sunset.html" aria-label="Details for Lake House at Sunset">Details</a></div></article>
-<article class="download-card">
-<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Lantern Rooftops"><img loading="lazy" src="/assets/lantern-rooftops-christmas-laptop.webp" alt="Lantern Rooftops Christmas gift preview" width="1536" height="1024" decoding="async"></button>
-<h3><a href="lantern-rooftops.html">Lantern Rooftops</a></h3><p>A rain-slick city lit by red lanterns. <strong>$10.00</strong></p><div class="product-actions"><a class="button button-outline cove-details-button" href="lantern-rooftops.html" aria-label="Details for Lantern Rooftops">Details</a></div></article>
-<article class="download-card">
 <button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Lotus Reverie"><img loading="lazy" src="/assets/lotus-reverie-christmas-listing.webp" alt="Lotus Reverie Christmas gift preview" width="1536" height="1024" decoding="async"></button>
 <h3><a href="lotus-reverie.html">Lotus Reverie</a></h3><p>A painted elephant beside a lotus pond. <strong>$10.00</strong></p><div class="product-actions"><a class="button button-outline cove-details-button" href="lotus-reverie.html" aria-label="Details for Lotus Reverie">Details</a></div></article>
-<article class="download-card" id="gothic"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Midnight Whiskers"><img loading="lazy" src="/assets/midnight-whiskers-holiday-gift.webp" alt="Midnight Whiskers Christmas gift preview" width="1536" height="1024" decoding="async"></button><h3><a href="midnight-whiskers.html">Midnight Whiskers</a></h3><p>A black kitten in a cozy room. <strong>$10.00</strong></p><div class="product-actions"><a class="button button-outline cove-details-button" href="midnight-whiskers.html" aria-label="Details for Midnight Whiskers">Details</a></div></article>
-<article class="download-card">
-<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Moonglass Flats"><img loading="lazy" src="/assets/moonglass-flats-holiday-gift.webp" alt="Moonglass Flats Christmas gift preview" width="1536" height="1024" decoding="async"></button>
-<h3><a href="moonglass-flats.html">Moonglass Flats</a></h3><p>Moonlit salt flats and distant mountains. <strong>$10.00</strong></p><div class="product-actions"><a class="button button-outline cove-details-button" href="moonglass-flats.html" aria-label="Details for Moonglass Flats">Details</a></div></article>
-<article class="download-card"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Moonlit Creator’s Haven"><img loading="lazy" src="/assets/moonlit-creators-haven-christmas-gift.webp" alt="Moonlit Creator’s Haven Christmas gift preview" width="1350" height="900" decoding="async"></button><h3><a href="moonlit-creators-haven.html">Moonlit Creator’s Haven</a></h3><p>A gothic studio by moonlight.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="moonlit-creators-haven.html" aria-label="Details for Moonlit Creator’s Haven">Details</a></div></article>
-<article class="download-card">
-<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Prism Downpour"><img loading="lazy" src="/assets/prism-downpour-christmas-listing.webp" alt="Prism Downpour Christmas gift preview" width="1350" height="900" decoding="async"></button>
-<h3><a href="prism-downpour.html">Prism Downpour</a></h3><p>A city umbrella in a burst of color.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="prism-downpour.html" aria-label="Details for Prism Downpour">Details</a></div></article>
 <article class="download-card">
 <button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Raccoon Hollow"><img loading="lazy" src="/assets/raccoon-hollow-christmas-listing.webp" alt="Raccoon Hollow Christmas gift preview" width="1350" height="900" decoding="async"></button>
 <h3><a href="raccoon-hollow.html">Raccoon Hollow</a></h3><p>A raccoon by a woodland creek.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="raccoon-hollow.html" aria-label="Details for Raccoon Hollow">Details</a></div></article>
-<article class="download-card"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Ravenhold"><img loading="lazy" src="/assets/ravenhold-holiday-listing.svg" alt="Ravenhold Christmas mockup showing the actual browser homepage"></button><h3><a href="ravenhold.html">Ravenhold</a></h3><p>Victorian gothic art and a raven portrait.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="ravenhold.html" aria-label="Details for Ravenhold">Details</a></div></article>
-<article class="download-card">
-<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Rose Orbit"><img loading="lazy" src="/assets/rose-orbit-christmas-listing.webp" alt="Rose Orbit Christmas gift preview" width="1350" height="900"></button>
-<h3><a href="rose-orbit.html">Rose Orbit</a></h3><p>A rose-covered observatory on a pink planet.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="rose-orbit.html" aria-label="Details for Rose Orbit">Details</a></div></article>
-<article class="download-card"><button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Sea Turtle Sanctuary"><img loading="lazy" src="/assets/sea-turtle-sanctuary-christmas-gift.webp" alt="Sea Turtle Sanctuary Christmas gift preview" width="1350" height="900" decoding="async"></button><h3><a href="sea-turtle-sanctuary.html">Sea Turtle Sanctuary</a></h3><p>A sea turtle in a tropical underwater scene.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="sea-turtle-sanctuary.html" aria-label="Details for Sea Turtle Sanctuary">Details</a></div></article>
-<article class="download-card">
-<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Skywoven Meadow"><img loading="lazy" src="/assets/skywoven-meadow-christmas-listing.webp" alt="Skywoven Meadow Christmas gift preview" width="1350" height="900" decoding="async"></button>
-<h3><a href="skywoven-meadow.html">Skywoven Meadow</a></h3><p>A golden meadow under a ribboned sky.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="skywoven-meadow.html" aria-label="Details for Skywoven Meadow">Details</a></div></article>
-<article class="download-card">
-<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Snowlight Nook"><img loading="lazy" src="/assets/snowlight-nook-christmas-listing.webp" alt="Snowlight Nook Christmas gift preview" width="1350" height="900" decoding="async"></button>
-<h3><a href="snowlight-nook.html">Snowlight Nook</a></h3><p>A cat in a snowy conservatory.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="snowlight-nook.html" aria-label="Details for Snowlight Nook">Details</a></div></article>
-<article class="download-card">
-<button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Sunburst Reef"><img loading="lazy" src="/assets/sunburst-reef-christmas-listing.webp" alt="Sunburst Reef Christmas gift preview" width="1350" height="900" decoding="async"></button>
-<h3><a href="sunburst-reef.html">Sunburst Reef</a></h3><p>A sunlit coral reef.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="sunburst-reef.html" aria-label="Details for Sunburst Reef">Details</a></div></article>
 <article class="download-card">
 <button type="button" class="cove-preview-trigger" data-cove-edition-preview aria-label="Enlarge preview: Vermilion Pass"><img loading="lazy" src="/assets/vermilion-pass-christmas-gift.webp" alt="Vermilion Pass Christmas gift preview with the painted elephant browser homepage on a desktop monitor" width="1536" height="1024"></button>
 <h3><a href="vermilion-pass.html">Vermilion Pass</a></h3><p>A painted elephant in a canyon river.</p><div class="product-actions"><a class="button button-outline cove-details-button" href="vermilion-pass.html" aria-label="Details for Vermilion Pass">Details</a></div></article>
