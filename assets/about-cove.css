@@ -1,0 +1,75 @@
+.cove-about {
+  --cove-ink: #233b35;
+  --cove-paper: #faf6ee;
+  --cove-line: #ddd4c1;
+  color: var(--cove-ink);
+}
+
+.cove-about .cove-wrap { width: min(1240px, calc(100% - 2 * clamp(16px, 4vw, 48px))); margin-inline: auto; }
+.cove-about h1, .cove-about h2, .cove-about h3 { color: inherit; margin: 0; line-height: 1.1; text-wrap: balance; }
+.cove-about h1 { font-size: clamp(2.4rem, 6vw, 5rem); }
+.cove-about h2 { font-size: clamp(2rem, 4.2vw, 3.5rem); }
+.cove-about .kicker { display: block; margin-bottom: 1rem; }
+.cove-about figure { margin-block: 0; margin-inline: 0; }
+.cove-about figure.cove-wrap { margin-inline: auto; }
+.cove-about figure img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.cove-about figcaption { margin-top: .75rem; font-size: .875rem; line-height: 1.5; text-align: center; }
+.cove-about .cove-prose p { font-size: clamp(1rem, 1.7vw, 1.125rem); line-height: 1.75; margin: 0 0 1em; }
+.cove-about .cove-prose p:last-child { margin-bottom: 0; }
+.cove-about .cove-prose h2 { margin-bottom: 1.3rem; }
+.cove-about .cove-dream { background: var(--cove-paper); padding: clamp(32px, 6vw, 80px) 0 28px; }
+.cove-about .cove-lead { text-align: center; margin-bottom: clamp(22px, 4vw, 40px); }
+.cove-about .cove-tagline { max-width: 34em; margin: 1em auto 0; font-size: clamp(1.05rem, 2.4vw, 1.45rem); line-height: 1.5; }
+.cove-about .cove-meaning, .cove-about .cove-story, .cove-about .cove-shop {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 5vw, 76px);
+  padding-block: clamp(40px, 7vw, 90px);
+  align-items: start;
+}
+.cove-about .cove-story, .cove-about .cove-shop { border-top: 1px solid var(--cove-line); }
+.cove-about .cove-shop { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; row-gap: 28px; }
+.cove-about .about-grid, .cove-about .cove-collections {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.cove-about .about-card { background: var(--cove-paper); border-top: 3px solid var(--sage, #708573); padding: 22px; border-radius: 0 0 12px 12px; }
+.cove-about .about-card h2 { font-size: 1.45rem; }
+.cove-about .about-card p { margin-bottom: 0; }
+.cove-about .cove-collections { list-style: none; margin: 0; padding: 0; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cove-about .cove-collections a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  height: 100%;
+  min-height: 58px;
+  padding: .75rem 1rem;
+  border: 1px solid var(--cove-line);
+  border-radius: 10px;
+  background: var(--cove-paper);
+  color: var(--cove-ink);
+  font-weight: 650;
+  text-decoration: none;
+}
+.cove-about .cove-collections a::after { content: "→"; }
+.cove-about .cove-collections a:hover { background: #eee7d7; text-decoration: underline; }
+.cove-about .cove-prose .cove-emphasis { font-size: clamp(1.25rem, 2.4vw, 1.8rem); font-weight: 650; }
+.cove-about .cove-night { background: #172a2c; color: #faf6ee; text-align: center; padding-block: clamp(36px, 6vw, 70px); }
+.cove-about .cove-night p { max-width: 42em; margin: 1em auto 1.75em; line-height: 1.6; }
+.cove-about .cove-journey { text-align: center; padding-block: clamp(36px, 6vw, 76px); }
+.cove-about .cove-journey .cove-prose { max-width: 42em; margin: 1.25rem auto; }
+.cove-about .cove-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 1.75rem 0; }
+.cove-about .amazon-follow-banner { display: block; max-width: 860px; margin-inline: auto; border-radius: 16px; overflow: hidden; }
+.cove-about .amazon-follow-banner img { display: block; width: 100%; height: auto; }
+.cove-about a:focus-visible { outline: 3px solid #285b57; outline-offset: 4px; }
+
+@media (max-width: 760px) {
+  .cove-about .cove-meaning, .cove-about .cove-story, .cove-about .cove-shop { grid-template-columns: 1fr; }
+  .cove-about .cove-shop figure { order: 1; }
+  .cove-about .cove-collections { order: 2; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cove-about .about-grid { grid-template-columns: 1fr; }
+  .cove-about .cove-panorama img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 69% center; }
+}
