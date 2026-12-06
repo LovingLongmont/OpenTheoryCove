@@ -138,14 +138,28 @@
   .bookshop-studio .studio-banner-copy h1 { font-size: clamp(1.75rem, 5vw, 3rem); }
 }
 
-.bookshop-studio .site-header .studio-facebook {
+.bookshop-studio .site-header .studio-social {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: .15rem;
+}
+.bookshop-studio .site-header .studio-social a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 32px;
-  align-self: center;
+  min-width: 36px;
+  min-height: 36px;
 }
-.bookshop-studio .site-header .studio-facebook:hover { color: #dfaa70; }
+.bookshop-studio .site-header .studio-social a:hover { color: #dfaa70; }
+.bookshop-studio .site-header .studio-social a:focus-visible {
+  outline: 2px solid #dfaa70;
+  outline-offset: -2px;
+  border-radius: 4px;
+}
+@media (max-width: 780px) {
+  .bookshop-studio .site-header .studio-social a { min-width: 44px; min-height: 44px; }
+}
 
 
 /* Shared product-card actions: readable, spaced and touch-friendly on every collection. */
