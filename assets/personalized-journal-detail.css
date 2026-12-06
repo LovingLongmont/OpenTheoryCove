@@ -1,0 +1,52 @@
+.journal-detail {
+  --journal-ink: #14343e;
+  --journal-paper: #f8f2e5;
+  --journal-gold: #d0a66d;
+  max-width: 1130px;
+  margin: 0 auto;
+  padding: 2rem 1.4rem 3.5rem;
+  color: var(--journal-ink);
+}
+.journal-detail a:focus-visible { outline: 3px solid #91601f; outline-offset: 4px; }
+.journal-crumb { margin-bottom: 1.5rem; }
+.journal-hero, .journal-interior {
+  display: grid;
+  grid-template-columns: minmax(0, 1.07fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4.5rem);
+}
+.journal-detail figure { margin: 0; min-width: 0; }
+.journal-detail img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.journal-detail figcaption { padding: .65rem .2rem; font-size: .91rem; line-height: 1.5; }
+.journal-edition { font-weight: 600; margin: 0 0 .55rem; }
+.journal-intro h1 { font-size: clamp(2.25rem, 4.8vw, 4rem); line-height: 1.04; margin: 0 0 1.15rem; }
+.journal-intro p { line-height: 1.65; }
+.journal-detail .journal-order {
+  display: inline-block;
+  background: var(--journal-ink);
+  color: #fff8e9;
+  padding: .85rem 1.25rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  text-align: center;
+}
+.journal-detail .journal-order:hover { background: #234d59; }
+.journal-meta { font-size: .9rem; }
+.journal-information { margin-top: 3.2rem; padding-top: 1.55rem; border-top: 1px solid var(--journal-gold); }
+.journal-visuals { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.15rem; }
+.journal-interior {
+  grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+  margin-top: 1.65rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: var(--journal-paper);
+  border: 1px solid #ddd0b6;
+  border-radius: 14px;
+}
+.journal-interior p { line-height: 1.6; max-width: 55ch; }
+.journal-more { margin-top: 2rem; }
+@media (max-width: 700px) {
+  .journal-hero, .journal-interior { grid-template-columns: 1fr; gap: 1rem; }
+  .journal-visuals { grid-template-columns: 1fr; max-width: 490px; }
+  .journal-interior img { max-width: 320px; }
+}
