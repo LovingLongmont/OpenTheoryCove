@@ -23,3 +23,7 @@
   display: inline-block;
   margin: 0;
 }
+
+.journal-catalog .library-card h2 {
+  font-size: 21px;
+}
