@@ -37,7 +37,7 @@ a:focus-visible { outline: 3px solid #19a1a6; outline-offset: 4px; }
   background: var(--scene) center / cover no-repeat;
   padding: clamp(5rem, 10vw, 10rem) 7% 8rem 12.6%;
 }
-.bookshop-studio { --scene: url('bookshop-studio-hero.webp'); }
+.bookshop-studio { --scene: url('bookshop-studio-hero-midnight-whiskers.webp'); }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,#10222068,transparent 64%); }
 .hero::after {
   content: ""; position: absolute; left: -8%; bottom: -5.55rem; width: 116%; height: 9.4rem;
@@ -132,6 +132,5 @@ a:focus-visible { outline: 3px solid #19a1a6; outline-offset: 4px; }
 
 .mockup-overlay[data-desktop-screen] { object-fit: cover; object-position: center top; }
 
-.bookshop-studio { --scene: url('bookshop-studio-hero-natural.webp'); }
 .cove-workshop { --scene: url('cove-workshop-hero-natural.webp'); }
 .cove-lifestyle-photo { display:block; width:100%; aspect-ratio:1.1; object-fit:cover; }

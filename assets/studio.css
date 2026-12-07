@@ -4,7 +4,7 @@
   --copper: #bc784c;
 }
 .bookshop-studio .studio-hero-art {
-  background-image: url('bookshop-studio-hero.webp');
+  background-image: var(--scene);
 }
 .bookshop-studio.workshop-inner {
   background: linear-gradient(180deg,#f7efe3 0%,#fbf5e9 65%,#ead9c5 100%);
