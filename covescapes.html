@@ -34,8 +34,7 @@
 .cove-catalog-intro-copy p{margin:0 0 .65rem}
 .cove-catalog-intro-copy p:last-child{margin:0}
 .cove-holiday-feature{display:flex;flex-direction:column;gap:.65rem;min-width:0}
-.cove-holiday-feature .cove-holiday-image{position:relative;flex:1;min-height:180px}
-.cove-holiday-image img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;object-position:top center}
+.cove-feature-video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#19363b}
 .cove-holiday-feature .cove-holiday-button{display:flex;align-items:center;justify-content:center;gap:.85rem;padding:.65rem .8rem;border:2px solid #cda65c;border-radius:.7rem;background:linear-gradient(145deg,#8b2437,#602031);color:#fff5dc;text-align:center;text-decoration:none;line-height:1.35;box-shadow:inset 0 0 0 2px #602031,0 2px 5px #39151d33}
 .cove-holiday-feature .cove-holiday-button:hover{background:#9a2940;color:#fff5dc}
 .cove-holiday-button:focus-visible{outline:2px solid #19363b;outline-offset:3px}
@@ -71,7 +70,7 @@
     clip-path: polygon(0 0, 50% 35%, 100% 0, 100% 100%, 50% 65%, 0 100%);
   }
 
-@media(max-width:800px){.cove-catalog-intro{grid-template-columns:1fr}.cove-holiday-feature .cove-holiday-image{min-height:0}.cove-holiday-image img{position:static;height:auto}}
+@media(max-width:800px){.cove-catalog-intro{grid-template-columns:1fr}}
 
 </style>
 <style>
@@ -103,10 +102,13 @@
 <main id="main">
 <div class="studio-inner-banner"><div class="studio-banner-copy"><span class="kicker">Create · Restore · Inspire</span><h1>CoveScapes</h1><p>Explore the CoveScapes collection of browser homepages.</p></div></div><section class="container section" style="padding-top:clamp(20px,3vw,40px)"><div class="cove-catalog-intro">
 <div id="covescapes" class="cove-catalog-intro-copy"><h2 id="browser-home-pages">Customizable Desktop Browser Homepages</h2><p><strong>Your browser. Your world. Your escape.</strong></p><p>Turn an ordinary browser homepage into a beautiful, functional space that reflects your personality. CoveScapes combines immersive scenic themes with customizable website shortcuts, organized categories and convenient search access.</p><p>Explore our customizable browser homepages below. Each edition is a digital ZIP download with supporting files and setup instructions.</p><p><a href="midnight-whiskers.html">View Midnight Whiskers</a> · <a href="covescapes-setup.html">See the desktop setup guide</a> · <a href="blog-organize-browser-bookmarks.html">Learn how to organize browser bookmarks</a></p></div>
-<aside class="cove-holiday-feature" aria-label="Midnight Whiskers Christmas sale">
-  <button type="button" class="cove-preview-trigger cove-holiday-image" data-cove-edition-preview aria-label="Enlarge Midnight Whiskers Christmas preview">
-    <img src="/assets/midnight-whiskers-homepage-christmas.webp" width="1200" height="800" decoding="async" alt="Midnight Whiskers black cat browser homepage shown as a Christmas gift">
-  </button>
+<aside class="cove-holiday-feature" aria-label="CoveScapes video and holiday sale">
+  <video class="cove-feature-video" controls playsinline preload="none"
+    width="1280" height="720" poster="/assets/covescapes-overview-poster.webp"
+    aria-label="Open Theory Cove CoveScapes video">
+    <source src="/assets/covescapes-overview.mp4" type="video/mp4">
+    <a href="/assets/covescapes-overview.mp4">Download the CoveScapes video</a>
+  </video>
   <a class="cove-holiday-button" href="https://www.etsy.com/shop/OpenTheoryCove">
         <span class="cove-holiday-wreath" aria-hidden="true"></span>
         <span><strong>All digital downloads are 25% off on Etsy</strong><br>
