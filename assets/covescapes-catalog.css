@@ -1,0 +1,69 @@
+.cove-category-menu,
+.cove-catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: start;
+}
+.cove-category-menu {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+}
+.cove-category-tile {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #d1b693;
+  border-radius: .65rem;
+  text-decoration: none;
+  scroll-margin-top: 7rem;
+}
+.cove-category-tile:hover,
+.cove-category-tile:focus-visible {
+  border-color: #8e5b32;
+}
+.cove-category-tile img,
+.cove-catalog-grid .cove-preview-trigger img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: #f4efe6;
+}
+.cove-category-copy {
+  display: grid;
+  gap: .3rem;
+  padding: .85rem 1rem;
+}
+.cove-category-copy > strong {
+  font-size: 1.15rem;
+}
+.cove-category-action {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.cove-category-back {
+  margin-bottom: 1rem;
+}
+.cove-catalog-grid .download-card {
+  min-width: 0;
+  border-radius: .65rem;
+}
+.cove-catalog-grid .cove-preview-trigger img {
+  border-radius: .4rem;
+}
+@media (max-width: 850px) {
+  .cove-category-menu {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 620px) {
+  .cove-category-menu,
+  .cove-catalog-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
