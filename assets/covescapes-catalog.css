@@ -1,13 +1,8 @@
 .cove-category-menu,
 .cove-catalog-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1rem, 3vw, 2rem);
-  align-items: start;
-}
-.cove-category-menu {
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: stretch;
+  gap: clamp(1rem, 3vw, 2rem);
 }
 .cove-category-tile {
   display: flex;
@@ -57,7 +52,8 @@
   border-radius: .4rem;
 }
 @media (max-width: 850px) {
-  .cove-category-menu {
+  .cove-category-menu,
+  .cove-catalog-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
