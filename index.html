@@ -156,7 +156,13 @@
 .bookshop-studio .otc-home-header .otc-shop-nav summary:focus-visible,
 .bookshop-studio .otc-home-header .otc-menu[open]>summary{color:#efb979}
 @media(prefers-reduced-motion:reduce){.bookshop-studio .otc-home-header .otc-shop-nav a,.bookshop-studio .otc-home-header .otc-shop-nav summary{transition:none}}
-</style><style id="otc-search-alignment">@media(min-width:901px){.bookshop-studio .otc-home-header .otc-right{width:max-content;max-width:100%;justify-self:end;grid-template-columns:minmax(0,1fr)}.bookshop-studio .otc-home-header .otc-lower{width:100%;min-width:0}.bookshop-studio .otc-home-header .otc-lower form{max-width:none;min-width:0}.bookshop-studio .otc-home-header .otc-lower .studio-social{flex-shrink:0}}</style></head>
+</style><style id="otc-search-alignment">@media(min-width:901px){.bookshop-studio .otc-home-header .otc-right{width:max-content;max-width:100%;justify-self:end;grid-template-columns:minmax(0,1fr)}.bookshop-studio .otc-home-header .otc-lower{width:100%;min-width:0}.bookshop-studio .otc-home-header .otc-lower form{max-width:none;min-width:0}.bookshop-studio .otc-home-header .otc-lower .studio-social{flex-shrink:0}}</style><style id="otc-home-collection-grid">
+#collections { grid-template-columns: repeat(5,minmax(0,1fr)); gap: clamp(.65rem,1.5vw,1.5rem); }
+#collections .card-title { font-size: clamp(1.1rem,1.65vw,1.65rem); min-height: 5.4rem; line-height: 1.15; overflow-wrap: anywhere; }
+@media (max-width: 1050px) { #collections { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (max-width: 780px) { #collections { grid-template-columns: repeat(2,minmax(0,1fr)); max-width: 680px; } }
+@media (max-width: 420px) { #collections { grid-template-columns: minmax(0,1fr); max-width: 440px; } }
+</style></head>
 <body class="bookshop-studio">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header otc-home-header"><a class="wordmark" href="https://opentheorycove.com/"><span class="mark" aria-hidden="true"><span></span><i></i><i></i><i></i></span><span>Open Theory Cove</span></a><div class="otc-right"><nav aria-label="Main navigation" class="otc-shop-nav">
@@ -195,6 +201,9 @@
     </aside>
   </section>
   <section class="collections" id="collections" aria-label="Shop collections">
+    <a class="card" id="collection-9" href="personalized-journals.html">
+      <img src="https://d123s6f1z9g2wk.cloudfront.net/files/2026/11/20261124211329-1f1e84be-5466-69a2-8024-ca52c26ab11d.png?revision=1795554946412&amp;s=2048" alt="Dear Future Me personalized journal featuring a golden retriever and colorful flowers" class="studio-product-photo" width="600" height="540" decoding="async"><span class="card-title">Personalized Journals<span class="flourish" aria-hidden="true">∿</span></span>
+    </a>
     <a class="card" id="collection-3" href="journals.html">
       <img src="/assets/studio-category-journals-product.webp" alt="A Journey Through My Crazy Mind black cat journal on a sunlit desk" class="studio-product-photo" loading="lazy" decoding="async"><span class="card-title">Journals<span class="flourish" aria-hidden="true">∿</span></span>
     </a>
