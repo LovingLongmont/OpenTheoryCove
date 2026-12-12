@@ -61,7 +61,38 @@
 @media(prefers-reduced-motion:reduce){.bookshop-studio .otc-home-header .otc-shop-nav a,.bookshop-studio .otc-home-header .otc-shop-nav summary{transition:none}}
 </style>
 <style id="otc-search-alignment">@media(min-width:901px){.bookshop-studio .otc-home-header .otc-right{width:max-content;max-width:100%;justify-self:end;grid-template-columns:minmax(0,1fr)}.bookshop-studio .otc-home-header .otc-lower{width:100%;min-width:0}.bookshop-studio .otc-home-header .otc-lower form{max-width:none;min-width:0}.bookshop-studio .otc-home-header .otc-lower .studio-social{flex-shrink:0}}</style><!-- OTC NAV STYLE END --><link rel="stylesheet" href="/assets/cove-directory-cards.css"><link rel="stylesheet" href="/assets/cove-review.css"><link rel="stylesheet" href="/assets/review/layout.css"><link rel="stylesheet" href="/assets/woodland-strip.css">
-<style>#main .review-lead{text-align:center;margin:18px auto 6px;padding:0}#main .review-lead h1{font:normal clamp(30px,3.5vw,46px)/1.14 Georgia;color:#164d44;margin:0 auto 10px}#main .review-lead p{max-width:850px;margin:0 auto;font:17px/1.55 Arial}#main .container.section{padding-block:12px 22px;margin-block:0}#main .cove-category-back,#main .cove-category-back+p{text-align:center;margin:6px auto}#main .cove-catalog-grid{margin-top:16px;gap:20px}</style></head>
+<style>#main .review-lead{text-align:center;margin:18px auto 6px;padding:0}#main .review-lead h1{font:normal clamp(30px,3.5vw,46px)/1.14 Georgia;color:#164d44;margin:0 auto 10px}#main .review-lead p{max-width:850px;margin:0 auto;font:17px/1.55 Arial}#main .container.section{padding-block:12px 22px;margin-block:0}#main .cove-category-back,#main .cove-category-back+p{text-align:center;margin:6px auto}#main .cove-catalog-grid{margin-top:16px;gap:20px}</style><style>
+#cove-categories{display:grid;grid-template-columns:24% minmax(0,1fr);gap:3%;font:16px/1.5 Arial,sans-serif;text-align:left;color:#203c34}
+#cove-categories a{color:#164d44;text-decoration:none;scroll-margin-top:130px}
+#cove-categories a:hover{text-decoration:underline}
+#cove-categories nav{display:block}
+#cove-categories nav a{display:block;border-radius:6px;padding:10px 11px}
+#cove-categories nav a:is([aria-current],:hover){background:#e9f1eb;font-weight:bold}
+#cove-categories b,#cove-categories small{display:block;color:#915332;letter-spacing:1.5px;font:bold 13px Arial;text-transform:uppercase}
+#cove-categories b{margin:15px 11px}
+#cove-categories .cs-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 18px}
+#cove-categories article{display:flex;flex-direction:column;gap:10px;text-align:center}
+#cove-categories img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;border-radius:10px}
+#cove-categories article>div{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1}
+#cove-categories h3{margin:0;font:normal 21px/1.2 Georgia,serif;flex:1}
+#cove-categories .cs-details{font-size:14px}
+#cove-categories .cs-shop{border-radius:30px;background:#164d44;color:white;font:bold 15px Arial;padding:13px 20px}
+#cove-categories article:first-child{grid-column:1/-1;display:grid;grid-template-columns:42% 1fr;align-items:center;background:#edf3ee;border-radius:10px;overflow:hidden;text-align:left;gap:18px}
+#cove-categories article:first-child div{align-items:start;padding:16px 14px 16px 0}
+#cove-categories article:first-child h3{font-size:28px}
+#cove-categories article:first-child img{aspect-ratio:auto}
+#cove-categories article p{margin:0;font:16px/1.4 Arial,sans-serif}
+@media(max-width:980px){#cove-categories{display:block}#cove-categories nav{display:flex;flex-wrap:wrap;justify-content:center;font-size:14px;margin-bottom:16px}#cove-categories b{width:100%;text-align:center;margin:5px}#cove-categories nav a{padding:7px}}
+@media(max-width:760px){#cove-categories .cs-products{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#cove-categories .cs-products{grid-template-columns:1fr}#cove-categories article:first-child{display:flex;text-align:center}#cove-categories article:first-child div{align-items:center;padding:0 14px 16px}#cove-categories article:first-child>a{width:100%}}
+
+#cove-categories button[data-cove-edition-preview]{font:14px Arial;color:#164d44;cursor:pointer;background:none;border:none;padding:4px;text-decoration:underline}
+#cove-categories button img[hidden]{display:none}
+#cove-categories .cs-empty{grid-column:1/-1;background:#edf3ee;border-radius:10px;padding:24px;align-self:start}
+#cove-categories .cs-empty a{text-decoration:underline}
+#main .cs-rule{display:flex;align-items:center;gap:10px;color:#bc784c;font-size:12px;margin:0 auto 18px}
+#main .cs-rule:before,#main .cs-rule:after{content:"";height:1px;background:#d8c5ab;flex:1}
+</style></head>
 <body class="bookshop-studio workshop-inner covescapes-page"><a class="skip" href="#main">Skip to content</a>
 <header class="site-header otc-home-header"><a class="wordmark" href="https://opentheorycove.com/"><svg aria-hidden="true" class="cove-symbol" width="48" height="44" viewBox="0 0 56 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="14" r="7" fill="#efb979" stroke="none"/><path stroke="#efb979" d="M28 2v2M16 6l2 2M40 6l-2 2M12 14h4M40 14h4"/><path d="M28 27Q19 18 4 19v18q14-1 24 7 10-8 24-7V19Q37 18 28 27v17"/><path stroke="#85d7c5" d="M9 26q8 0 14 4m10 0q6-4 14-4M9 32q8 0 14 4m10 0q6-4 14-4"/></svg><span>Open Theory Cove</span></a><div class="otc-right"><nav aria-label="Main navigation" class="otc-shop-nav">
 <details class="otc-menu"><summary>Books &amp; Journals</summary><div class="otc-dropdown"><a href="/books.html">Books</a><a href="/journals.html">All Journals</a><a href="/personalized-journals.html">Personalized Journals</a><a href="/sketchbooks.html">Sketchbooks</a><a href="/genealogy.html">Genealogy &amp; Family History</a><a href="/planners-logbooks.html">Planners &amp; Logbooks</a></div></details>
@@ -82,12 +113,19 @@
 <main id="main">
   <div class="review-lead"><h1>Dogs &amp; Puppies CoveScapes</h1><p>Blossom Tails pairs a puppy portrait with spring flowers. Give your pet care resources, favorite shops and photo albums a home on your browser start page. Each customizable desktop start page comes as a digital ZIP download with setup instructions for organizing your favorite websites into categories.</p></div>
   <section class="container section" aria-label="Dogs &amp; Puppies designs">
-    <nav class="cove-category-back" aria-label="Breadcrumb"><a href="covescapes.html#dogs">← All CoveScapes categories</a></nav>
-    <p>Select a design to see its details, or choose Enlarge preview for a closer look.</p>
-    <div class="cove-catalog-grid">
-      <article class="download-card"><a class="cove-cover" href="blossom-tails.html"><img alt="Blossom Tails browser homepage with three white terriers on a desktop monitor" decoding="async" loading="lazy" src="https://pe56d.s3.amazonaws.com/o_1k9hqhnu31coc16ts1vnv1iig1vbj1l.png"/></a><div class="cove-copy"><h3><a href="blossom-tails.html">Blossom Tails</a></h3><p>Three white terriers in a cherry blossom garden. </p><div class="cove-options"><strong>$10.00</strong><button type="button" data-cove-edition-preview aria-label="Enlarge preview: Blossom Tails"><img hidden alt="Blossom Tails browser homepage with three white terriers on a desktop monitor" src="https://pe56d.s3.amazonaws.com/o_1k9hqhnu31coc16ts1vnv1iig1vbj1l.png" loading="lazy">Enlarge preview</button></div><div class="product-actions"><a aria-label="Details for Blossom Tails" class="button button-outline cove-details-button" href="blossom-tails.html">Details</a></div></div></article>
-    </div>
-  </section>
+    <div class="cs-rule" aria-hidden="true">✦</div><div id="cove-categories"><nav aria-label="Shop by category"><b>Shop by category</b><a href="covescapes.html#cove-categories">All CoveScapes (29)</a>
+<a id="imagined" href="covescapes-colorful.html">Art &amp; Colorful Designs (3)</a>
+<a id="cats" href="covescapes-cats.html">Cats &amp; Kittens (5)</a>
+<a id="dogs" aria-current="page" href="covescapes-dogs.html">Dogs &amp; Puppies (1)</a>
+<a id="cozy" href="covescapes-cozy.html">Cozy &amp; Seasonal (1)</a>
+<a id="gothic" href="covescapes-gothic.html">Fantasy &amp; Gothic (2)</a>
+<a id="industrial" href="covescapes-steampunk.html">Industrial &amp; Steampunk (1)</a>
+<a id="water" href="covescapes-lakes-coastal.html">Lakes &amp; Coastal Living (1)</a>
+<a id="music" href="covescapes-music.html">Music &amp; Entertainment (coming soon)</a>
+<a id="ocean" href="covescapes-ocean.html">Ocean &amp; Marine Life (2)</a>
+<a id="professions" href="covescapes-professions.html">Professions &amp; Occupations (2)</a>
+<a id="wildlife" href="covescapes-wildlife.html">Wildlife &amp; Wilderness (11)</a></nav><div class="cs-products"><article><a href="blossom-tails.html"><img src="https://pe56d.s3.amazonaws.com/o_1k9hqhnu31coc16ts1vnv1iig1vbj1l.png" loading="lazy" alt="Blossom Tails browser homepage preview"></a>
+<div><small>FEATURED</small><h3><a href="blossom-tails.html">Blossom Tails</a></h3><p>A puppy framed by spring blossoms greets you each time you open your homepage. Keep pet care resources and favorite sites close by.</p><strong>$10.00</strong><a class="cs-details" href="blossom-tails.html">View details ›</a><button type="button" data-cove-edition-preview aria-label="Enlarge preview: Blossom Tails"><img hidden alt="Blossom Tails browser homepage with three white terriers on a desktop monitor" src="https://pe56d.s3.amazonaws.com/o_1k9hqhnu31coc16ts1vnv1iig1vbj1l.png" loading="lazy">Enlarge preview</button><a class="cs-shop" href="https://payhip.com/b/hqpO9">Shop on Payhip</a></div></article></div></div></section>
 </main><footer class="otc-footer-v2" id="otc-shared-footer"><nav aria-label="Footer"><a href="/">Home</a> · <a href="/books.html">Books</a> · <a href="/personalized-journals.html">Personalized Journals</a> · <a href="/contact.html">Contact</a> · <a href="/sitemap.html">Site map</a></nav></footer><script src="/assets/site-footer.js" defer></script>
 <dialog class="cove-edition-lightbox" id="cove-edition-lightbox" aria-labelledby="cove-edition-lightbox-title">
 <header><strong id="cove-edition-lightbox-title">CoveScapes previews</strong><button type="button" data-close autofocus>Close ×</button></header>
