@@ -1,15 +1,1 @@
-// The HTML already contains the featured card. Respect real timestamps for later additions.
-(() => {
- const spot=document.querySelector('.collection-spotlight');
- if (!spot) return;
- const cards=Array.from(document.querySelectorAll('.otc-shelf article[data-added]'))
-   .filter(el=>Number.isFinite(Date.parse(el.dataset.added)))
-   .sort((a,b)=>Date.parse(b.dataset.added)-Date.parse(a.dataset.added));
- const latest=cards[0];
- if (!latest || !latest.dataset.page || !latest.dataset.title || !latest.querySelector('img')) return;
- const link=spot.querySelector('a'), image=spot.querySelector('img');
- link.href=latest.dataset.page;
- image.src=latest.querySelector('img').src;
- image.alt=latest.querySelector('img').alt;
- spot.querySelector('h3').textContent=latest.dataset.title;
-})();
+(()=>{const spot=document.querySelector('.collection-spotlight');if(!spot)return;const cards=[...document.querySelectorAll('.journal-catalog .library-grid .library-card')];let best=null;for(const card of cards){const link=card.querySelector('.library-cover-link'),img=link?.querySelector('img'),title=card.querySelector('h2');if(!link||!img||!title)continue;const order=Array.from(card.querySelectorAll('a[href]')).map(a=>a.getAttribute('href').match(/printify\.me\/product\/(\d+)/)?.[1]).find(Boolean);const date=Date.parse(card.dataset.added||'');const rank=Number(order)||0;if(!best||(Number.isFinite(date)&&(!Number.isFinite(best.date)||date>best.date))||(!Number.isFinite(date)&&!Number.isFinite(best.date)&&rank>best.rank)){best={link,img,title,date,rank}}}if(!best)return;const a=spot.querySelector('a'),image=spot.querySelector('img');a.href=best.link.href;image.src=best.img.getAttribute('src');image.alt=best.img.alt||best.title.textContent;spot.querySelector('h3').textContent=best.title.textContent.replace(/ Personalized Hardcover Journal$/,'');})();
