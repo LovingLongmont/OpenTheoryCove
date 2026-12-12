@@ -71,7 +71,7 @@
 #cove-categories nav a:is([aria-current],:hover){background:#e9f1eb;font-weight:bold}
 #cove-categories b,#cove-categories small{display:block;color:#915332;letter-spacing:1.5px;font:bold 13px Arial;text-transform:uppercase}
 #cove-categories b{margin:15px 11px}
-#cove-categories .cs-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 18px}
+#cove-categories .cs-products{display:grid;align-self:start;align-content:start;min-width:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 18px}
 #cove-categories article{display:flex;flex-direction:column;gap:10px;text-align:center}
 #cove-categories img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;border-radius:10px}
 #cove-categories article>div{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1}
@@ -81,7 +81,8 @@
 #cove-categories article:first-child{grid-column:1/-1;display:grid;grid-template-columns:42% 1fr;align-items:center;background:#edf3ee;border-radius:10px;overflow:hidden;text-align:left;gap:18px}
 #cove-categories article:first-child div{align-items:start;padding:16px 14px 16px 0}
 #cove-categories article:first-child h3{font-size:28px}
-#cove-categories article:first-child img{aspect-ratio:auto}
+#cove-categories article:first-child img{aspect-ratio:3/2;object-fit:contain}
+#cove-categories article:first-child>a{min-width:0;width:100%}
 #cove-categories article p{margin:0;font:16px/1.4 Arial,sans-serif}
 @media(max-width:980px){#cove-categories{display:block}#cove-categories nav{display:flex;flex-wrap:wrap;justify-content:center;font-size:14px;margin-bottom:16px}#cove-categories b{width:100%;text-align:center;margin:5px}#cove-categories nav a{padding:7px}}
 @media(max-width:760px){#cove-categories .cs-products{grid-template-columns:repeat(2,minmax(0,1fr))}}
