@@ -74,7 +74,9 @@
 #main .browse .more{font-size:14px}
 #main .browse .shop{background:#164d44;color:white;border-radius:30px;font:bold 15px Arial;padding:13px 20px;text-align:center}
 #main .browse .shop:hover{background:#246454}
-#main #switch-view{background:transparent;color:#164d44;text-decoration:underline;border:0;cursor:pointer;font:14px Arial;padding:12px}
+#main.cove-list>p{margin-bottom:0}
+#main .apparel-rule{display:flex;align-items:center;gap:10px;margin:7px 0 10px;color:#bc784c;line-height:1;font-size:12px}
+#main .apparel-rule::before,#main .apparel-rule::after{content:"";height:1px;flex:1;background:#d8c5ab}
 @media(max-width:900px){
 #main .browse{display:block}
 #main .browse nav{display:flex;flex-wrap:wrap;justify-content:center;font-size:14px;padding:0 0 12px}
@@ -109,38 +111,34 @@
 <main id="main" class="cove-list">
 <h1>Apparel</h1>
 <p>Find a mountain graphic T-shirt for weekends at the lake, a cozy cat hoodie for book lovers, or a women’s full-zip fleece jacket for cool mornings on the trail.</p>
+<div class="apparel-rule" aria-hidden="true">✦</div>
 <div class="browse"><nav aria-label="Shop by category">
 <b>Shop by category</b>
 <a href="#main" aria-current="true">All apparel (4)</a>
 <a href="#t-shirts">T-Shirts (1)</a>
 <a href="#hoodies-jackets">Hoodies &amp; Jackets (3)</a>
 <a href="shoes-sandals.html">Shoes &amp; Sandals (3) ›</a>
-<button type="button" id="switch-view">Show original product photos</button></nav>
+</nav>
 <section aria-label="Apparel products" aria-live="polite">
 <article data-group="hoodies-jackets" >
-<a href="open-theory-cove-womens-fleece-jacket.html"><img src="/assets/apparel/fleece-trail.webp" width="800" height="800" alt="Women’s charcoal fleece on an autumn trail"><img hidden alt="Charcoal women’s fleece jacket with Open Theory Cove chest lettering"  height="960" loading="lazy" src="/assets/apparel/womens-fleece-jacket-1.webp" width="960"/></a>
+<a href="open-theory-cove-womens-fleece-jacket.html"><img src="/assets/apparel/fleece-trail.webp" width="800" height="800" alt="Women’s charcoal fleece on an autumn trail"></a>
 <div><small>FEATURED</small><h2><a href="open-theory-cove-womens-fleece-jacket.html">Open Theory Cove Women&#x27;s Fleece Jacket</a></h2><p class="fleece-copy">Zip up this charcoal fleece for a cool morning walk. The brushed lining adds warmth, and two zippered pockets keep your keys and phone close at hand.</p><strong>From $56.77</strong><a class="more" href="open-theory-cove-womens-fleece-jacket.html">View details ›</a>
 <a class="shop" href="https://open-theory-cove.printify.me/product/35683691">Shop on Printify</a></div></article>
 <article data-group="t-shirts" id="t-shirts">
-<a href="mountain-soul-tee.html"><img src="/assets/apparel/tee.webp" width="800" height="800" alt="Mountain Soul T-shirt at a mountain lake at sunset"><img hidden alt="Mountain Soul sunset and lake design on a white crew neck T-shirt"  height="1000" loading="eager" src="/assets/apparel/35984551-main.webp" width="1000"/></a>
+<a href="mountain-soul-tee.html"><img src="/assets/apparel/tee.webp" width="800" height="800" alt="Mountain Soul T-shirt at a mountain lake at sunset"></a>
 <div><h2><a href="mountain-soul-tee.html">Mountain Soul T-Shirt</a></h2><strong>From $18.29</strong><a class="more" href="mountain-soul-tee.html">View details ›</a>
 <a class="shop" href="https://open-theory-cove.printify.me/product/35984551">Shop on Printify</a></div></article>
 <article data-group="hoodies-jackets" id="hoodies-jackets">
-<a href="the-unavailable-society-hoodie.html"><img src="/assets/apparel/reader.webp" width="800" height="800" alt="The Unavailable Society hoodie in a bookshop with a tabby cat"><img hidden alt="Small chest emblem and printed sleeves"  height="1100" loading="lazy" src="/assets/apparel/35771753-front.webp" width="1100"/></a>
+<a href="the-unavailable-society-hoodie.html"><img src="/assets/apparel/reader.webp" width="800" height="800" alt="The Unavailable Society hoodie in a bookshop with a tabby cat"></a>
 <div><h2><a href="the-unavailable-society-hoodie.html">The Unavailable Society Hoodie</a></h2><strong>From $102.41</strong><a class="more" href="the-unavailable-society-hoodie.html">View details ›</a>
 <a class="shop" href="https://open-theory-cove.printify.me/product/35771753">Shop on Printify</a></div></article>
 <article data-group="hoodies-jackets" >
-<a href="mountain-soul-hoodie.html"><img src="/assets/apparel/peak.webp" width="800" height="800" alt="Mountain Soul hoodie at a snowy mountain overlook"><img hidden alt="Mountain Soul lettering and a sunset lake on the front"  height="1100" loading="lazy" src="/assets/apparel/35771687-front.webp" width="1100"/></a>
+<a href="mountain-soul-hoodie.html"><img src="/assets/apparel/peak.webp" width="800" height="800" alt="Mountain Soul hoodie at a snowy mountain overlook"></a>
 <div><h2><a href="mountain-soul-hoodie.html">Mountain Soul Hoodie</a></h2><strong>From $102.41</strong><a class="more" href="mountain-soul-hoodie.html">View details ›</a>
 <a class="shop" href="https://open-theory-cove.printify.me/product/35771687">Shop on Printify</a></div></article></section></div>
 </main>
 <script>
 (()=>{
- const toggle=document.getElementById('switch-view');
- toggle.onclick=()=>{
- document.querySelectorAll('.browse article img').forEach(img=>img.hidden=!img.hidden);
- toggle.textContent=document.querySelector('.browse article img').hidden?'Show lifestyle mockups':'Show original product photos';
- };
  const links=document.querySelectorAll('.browse nav a[href^="#"]');
  function filter(){
  const group=['#t-shirts','#hoodies-jackets'].includes(location.hash)?location.hash:'#main';
