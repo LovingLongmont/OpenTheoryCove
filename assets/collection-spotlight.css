@@ -1,0 +1,9 @@
+.collection-intro-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(1.25rem,4vw,3rem);align-items:center;margin-bottom:2rem}
+.collection-spotlight{width:100%;max-width:340px;justify-self:end}
+.bookshop-studio .collection-spotlight a{display:block;overflow:hidden;border:1px solid #bc784c;border-radius:1rem;background:#103039;color:#fff3df;text-decoration:none}
+.collection-spotlight img{display:block;width:100%;height:auto;aspect-ratio:1.1;object-fit:cover}
+.collection-spotlight-caption{padding:.85rem;text-align:center}
+.collection-spotlight-caption h3{color:#fff3df;margin:.3rem 0;font-size:1.35rem}
+.collection-spotlight-caption span{color:#efb979;font-size:.9rem}
+.collection-spotlight a:focus-visible{outline:3px solid #bc784c;outline-offset:3px}
+@media(max-width:700px){.collection-intro-layout{grid-template-columns:1fr}.collection-spotlight{justify-self:center}}
