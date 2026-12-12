@@ -1,0 +1,5 @@
+
+#otc-shared-footer .otcf-banner{display:none}
+.woodland-strip{position:relative;width:100%;filter:drop-shadow(0 5px 6px rgb(53 35 21 / 24%))}
+.woodland-strip svg{display:block;width:100%;height:max(90px,16vw)}
+@media(max-width:760px){.woodland-strip svg{height:26vw}}
