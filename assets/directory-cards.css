@@ -1,0 +1,50 @@
+.bookshop-studio .library-grid.otc-editorial-products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;align-items:stretch}
+.bookshop-studio .otc-editorial-products .library-card{display:flex;flex-direction:column;gap:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;min-width:0}
+.bookshop-studio .otc-editorial-products .library-cover-link{display:block;margin:0;overflow:hidden;border-radius:3px}
+.bookshop-studio .otc-editorial-products .library-cover-crop{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#f5efe2;max-height:none;margin:0}
+.otc-editorial-products .otc-horizontal-copy{display:flex;flex-direction:column;flex:1;gap:.3rem;padding:.65rem 0 0;min-width:0}
+.bookshop-studio .otc-editorial-products h2{font-size:clamp(1rem,1.5vw,1.3rem);line-height:1.25;margin:0;color:#103039}
+.bookshop-studio .otc-editorial-products .otc-product-type{font-size:.82rem;line-height:1.35;margin:0;color:#625a4c}
+.bookshop-studio .otc-editorial-products .product-actions{display:flex;margin-top:auto;padding-top:.55rem}
+.bookshop-studio .otc-editorial-products .product-actions a{display:block;width:100%;text-align:center;background:#e4bd79;color:#103039;border:1px solid #c49a5e;border-radius:4px;padding:.65rem .25rem;font-size:.85rem;text-decoration:none}
+.bookshop-studio .otc-editorial-products .library-card{background:#fff;border:1px solid #d1b693;border-radius:.65rem;overflow:hidden}
+.bookshop-studio .otc-editorial-products .library-cover-link{border-radius:0;flex:none}
+.bookshop-studio .otc-editorial-products .otc-horizontal-copy{padding:clamp(.65rem,1.15vw,1rem);background:#fff}
+.bookshop-studio .otc-editorial-products .product-actions a{box-sizing:border-box;min-height:44px;display:flex;align-items:center;justify-content:center;white-space:normal}
+.bookshop-studio .otc-editorial-products .product-actions a:hover{background:#103039;color:white}
+@media(max-width:480px){.bookshop-studio .library-grid.otc-editorial-products{gap:.75rem}.bookshop-studio .otc-editorial-products .product-actions a{font-size:.8rem}.bookshop-studio .otc-editorial-products .otc-horizontal-copy{padding:.6rem}}
+.bookshop-studio .otc-editorial-products .otc-horizontal-copy{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr auto;align-items:start;gap:.22rem .35rem;padding:.7rem}
+.bookshop-studio .otc-editorial-products h2{font-size:1.05rem;grid-column:1/-1}
+.bookshop-studio .otc-editorial-products h2 a{color:inherit;text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:1px;text-decoration-color:#b79965}
+.bookshop-studio .otc-editorial-products h2 a:hover{text-decoration-color:currentColor}
+.bookshop-studio .otc-editorial-products .journal-price{grid-area:2/2;color:#103039;font-size:.87rem;line-height:1.3}
+.bookshop-studio .otc-editorial-products .otc-product-type{font-size:.76rem;grid-area:2/1}
+.bookshop-studio .otc-editorial-products .product-actions{grid-column:1/-1;padding-top:.25rem}
+.bookshop-studio .otc-editorial-products .product-actions a{padding:.45rem .15rem;font-size:.81rem}
+@media(max-width:480px){.bookshop-studio .otc-editorial-products h2{font-size:.96rem}.bookshop-studio .otc-editorial-products .otc-horizontal-copy{padding:.5rem}}
+.bookshop-studio main .otc-editorial-products .library-card{box-sizing:border-box;min-width:0;width:100%;height:auto;padding:0;border:1px solid #d1b693;border-radius:.65rem;background:white;box-shadow:none;overflow:hidden;text-align:left;overflow-wrap:anywhere}
+.bookshop-studio main .otc-editorial-products .library-cover-link{display:block;width:100%;height:auto;aspect-ratio:1;padding:0;max-height:none;margin:0}
+.bookshop-studio main .otc-editorial-products .library-cover-crop{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;box-shadow:none;border:none;border-radius:0}
+.bookshop-studio main .otc-editorial-products .otc-horizontal-copy{width:100%;box-sizing:border-box;grid-template-columns:minmax(0,1fr) auto}
+.bookshop-studio main .otc-editorial-products .otc-product-type{min-width:0;margin:0;line-height:1.35}
+.bookshop-studio main .otc-editorial-products .product-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:.35rem;margin:0}
+.bookshop-studio main .otc-editorial-products .product-actions a{margin:0;min-width:0;text-align:center;line-height:1.25}
+.bookshop-studio main .otc-editorial-products .product-actions a:focus-visible{outline:2px solid #103039;outline-offset:2px}
+.bookshop-studio main :is(.journal-category-menu,.otc-category-grid){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem}
+.bookshop-studio main :is(.journal-category-tile,.otc-category-card,.printable-preview){display:flex;flex-direction:column;border:1px solid #d1b693;background:white;border-radius:.65rem;overflow:hidden;color:#103039;text-decoration:none}
+.bookshop-studio main :is(.journal-category-tile,.otc-category-card,.printable-preview) img{display:block;aspect-ratio:1;width:100%;height:auto;object-fit:contain;background:#f5efe2;padding:0;border:0;border-radius:0}
+.bookshop-studio main :is(.journal-category-tile>span,.otc-category-card .otc-category-title,.printable-preview span){font:1.05rem/1.25 Georgia,serif;min-height:0;padding:.8rem .6rem;text-align:center;color:#103039;text-decoration:underline;text-decoration-color:#b79965;text-underline-offset:.16em}
+.bookshop-studio main :is(.journal-tile-flourish,.otc-category-flourish){display:none}
+.bookshop-studio .printable-preview strong{margin:auto .7rem .7rem;text-align:center;font-size:.9rem}
+.bookshop-studio .journal-preview-grid .printable-preview img{aspect-ratio:4/5}
+.bookshop-studio .journal-preview-grid+.cta{background:#e4bd79;color:#103039;border:1px solid #c49a5e}
+@media(max-width:960px){.bookshop-studio main :is(.library-grid.otc-editorial-products,.otc-category-grid,.journal-category-menu){grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}}
+@media(max-width:480px){.bookshop-studio main :is(.library-grid.otc-editorial-products,.otc-category-grid,.journal-category-menu){gap:.72rem}.bookshop-studio main .otc-editorial-products .otc-horizontal-copy{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto auto}.bookshop-studio main .otc-editorial-products .journal-price{grid-area:3/1}}
+.bookshop-studio main .otc-category-grid .otc-category-card{background:#fff;color:#103039;border:1px solid #d1b693;border-radius:.65rem}
+.bookshop-studio main .otc-category-grid .otc-category-card:hover{border-color:#916636}
+@media(max-width:900px){
+.bookshop-studio .site-header.otc-home-header{grid-template-columns:minmax(0,1fr)}
+.bookshop-studio .otc-home-header :is(.otc-right,.otc-shop-nav,.otc-lower,form,input){min-width:0;max-width:100%;box-sizing:border-box}
+.bookshop-studio .otc-home-header .otc-right{grid-template-columns:minmax(0,1fr);width:100%}
+.bookshop-studio .otc-home-header .otc-lower{flex-wrap:wrap;justify-content:center}
+}
