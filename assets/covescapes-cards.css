@@ -12,3 +12,12 @@
 #cove-categories .cs-links button{padding:2px}
 #cove-categories .cs-products article:first-child .cs-shop{padding:11px 19px}
 @media(max-width:760px){#cove-categories .cs-products article:first-child{display:flex;gap:0;text-align:center}#cove-categories .cs-products article:first-child>div{align-items:center;padding:15px}#cove-categories .cs-products article:first-child h3{text-align:center}}
+#cove-categories .cs-products article:first-child div.cs-links{padding:0;align-items:center;justify-content:flex-start;flex-direction:row;gap:4px 14px}
+#cove-categories .cs-products article:first-child>div{gap:4px;padding:8px 14px}
+#cove-categories .cs-products article:first-child .cs-links button{padding:2px 0}
+@media(min-width:761px) and (max-width:1220px){
+#cove-categories .cs-products article:first-child>div{gap:3px;padding:6px 10px}
+#cove-categories .cs-products article:first-child p{font-size:14px;line-height:1.25}
+#cove-categories .cs-products article:first-child .cs-shop{padding:8px 15px}
+}
+@media(max-width:760px){#cove-categories .cs-products article:first-child div.cs-links{justify-content:center}}
