@@ -1,0 +1,12 @@
+#main .plain-intro{padding-top:clamp(1.4rem,3vw,2.6rem);padding-bottom:0;margin-bottom:0}
+#main .plain-intro h1,#main .buybox h1,#main .plain-title,#main #browser-home-pages{
+  font:normal clamp(2rem,4vw,3.75rem)/1.08 Georgia,serif;letter-spacing:-.025em;color:#173b40;
+  margin:0 0 .85rem;overflow-wrap:anywhere;text-wrap:pretty
+}
+#main .plain-intro p{color:#263f41;max-width:78ch;line-height:1.6;margin:.5rem 0 0}
+#main .plain-intro+.library-section,#main .plain-intro+section.container{padding-top:1.5rem}
+#main .plain-intro+.journal-category-menu{margin-top:1.25rem}
+#main .buybox h1{font-size:clamp(2rem,3.6vw,3.45rem)}
+#main .buybox .product-asin{padding-bottom:.65rem}
+#main #browser-home-pages{font-size:clamp(2rem,3.2vw,3rem)}
+#main.error-page .plain-title{margin-top:2rem}
