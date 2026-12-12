@@ -58,3 +58,8 @@ body.bookshop-studio main .studio-banner-copy h1{font-size:clamp(1.7rem,3.3vw,3.
  body.bookshop-studio .otc-home-header .otc-lower .studio-social svg{width:18px}
  body.bookshop-studio .otc-home-header .otc-dropdown{position:fixed;left:5%;right:5%;top:auto;max-height:55vh;overflow:auto}
 }
+
+/* Woodland sunset gold */
+.otc-home-header .otc-lower form[role="search"] button[type="submit"]{background:#f9d048;color:#102f38;border-color:#f9d048}
+.otc-home-header .otc-lower form[role="search"] button[type="submit"]:hover{background:#ffec56;border-color:#ffec56;color:#102f38}
+.otc-home-header .otc-lower form[role="search"] button[type="submit"]:focus-visible{outline:2px solid #fff8da;outline-offset:3px}
