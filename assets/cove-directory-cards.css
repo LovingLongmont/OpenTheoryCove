@@ -1,0 +1,21 @@
+.covescapes-page main .cove-catalog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.7rem,2vw,1.5rem);align-items:stretch}
+.covescapes-page main .cove-catalog-grid .download-card{background:white;color:#103039;border:1px solid #d1b693;border-radius:.65rem;overflow:hidden;padding:0;margin:0;display:flex;flex-direction:column;gap:0;min-width:0;box-shadow:none}
+.cove-cover,.cove-cover img{display:block;width:100%;margin:0}
+.covescapes-page main .cove-cover img{height:auto;max-height:none;aspect-ratio:3/2;object-fit:contain;border-radius:0;background:#f5efe2}
+.cove-copy{display:flex;flex:1;flex-direction:column;padding:clamp(.55rem,1.5vw,.95rem);gap:.38rem;overflow-wrap:anywhere}
+.covescapes-page main .cove-copy h3{font:normal 1.08rem/1.25 Georgia,serif;margin:0}
+.cove-copy h3 a{color:#103039;text-decoration:underline;text-decoration-color:#b79965;text-underline-offset:.16em}
+.covescapes-page main .cove-copy p{font-size:.86rem;line-height:1.4;color:#605748;margin:0 0 .2rem}
+.cove-copy .cove-options{display:flex;gap:.35rem;justify-content:space-between;flex-wrap:wrap;align-items:center;margin-top:auto;font-size:.88rem}
+.cove-options button{background:none;border:none;padding:.35rem 0;cursor:zoom-in;text-decoration:underline;text-underline-offset:.16em;color:#164446;font-size:.82rem}
+.covescapes-page main .cove-copy .product-actions{padding:0;margin:0;display:block}
+.covescapes-page main .cove-copy .product-actions a{display:flex;justify-content:center;align-items:center;box-sizing:border-box;width:100%;min-width:0;min-height:44px;margin:0;background:#e4bd79;color:#103039;border:1px solid #c49a5e;border-radius:4px;padding:.45rem .15rem;font-size:.85rem;line-height:1.25;text-decoration:none}
+.covescapes-page main .cove-copy .product-actions a:hover{background:#103039;color:white}
+.cove-catalog-grid :focus-visible{outline:3px solid #ae7134;outline-offset:-3px}
+@media(max-width:900px){
+.bookshop-studio .site-header.otc-home-header{grid-template-columns:minmax(0,1fr)}
+.bookshop-studio .otc-home-header :is(.otc-right,.otc-shop-nav,.otc-lower,form,input){min-width:0;max-width:100%;box-sizing:border-box}
+.bookshop-studio .otc-home-header .otc-right{grid-template-columns:minmax(0,1fr);width:100%}
+.bookshop-studio .otc-home-header .otc-lower{flex-wrap:wrap;justify-content:center}}
+@media(max-width:520px){.covescapes-page main .cove-copy h3{font-size:1rem}.covescapes-page main .cove-copy p{font-size:.8rem}.cove-options button{min-height:36px}.cove-copy .cove-options{flex-direction:column;align-items:start;gap:0}}
+.cove-options img[hidden]{display:none!important}
