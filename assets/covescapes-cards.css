@@ -1,0 +1,14 @@
+#cove-categories .cs-products{align-self:start;align-content:start;gap:20px 16px}
+#cove-categories .cs-products article{border:1px solid #cdbc9f;border-radius:12px;overflow:hidden;background:#fffaf1;box-sizing:border-box;min-width:0}
+#cove-categories .cs-products article img{border-radius:0}
+#cove-categories .cs-products article>div{padding:2px 10px 16px;gap:6px}
+#cove-categories .cs-products article:first-child{grid-template-columns:50% 1fr;align-items:center;gap:0;border-color:#bfae90;background:transparent}
+#cove-categories .cs-products article:first-child>a{width:100%;display:block;align-self:center}
+#cove-categories .cs-products article:first-child>a img{aspect-ratio:3/2;width:100%;height:auto;display:block;object-fit:contain}
+#cove-categories .cs-products article:first-child>div{padding:10px 16px;gap:5px;box-sizing:border-box;align-self:stretch;justify-content:center;background:#edf3ee}
+#cove-categories .cs-products article:first-child h3{flex:none;font-size:clamp(21px,1.75vw,27px)}
+#cove-categories .cs-products article:first-child p{font-size:15px;line-height:1.35}
+#cove-categories .cs-links{display:flex;align-items:center;flex-wrap:wrap;gap:3px 12px;justify-content:center}
+#cove-categories .cs-links button{padding:2px}
+#cove-categories .cs-products article:first-child .cs-shop{padding:11px 19px}
+@media(max-width:760px){#cove-categories .cs-products article:first-child{display:flex;gap:0;text-align:center}#cove-categories .cs-products article:first-child>div{align-items:center;padding:15px}#cove-categories .cs-products article:first-child h3{text-align:center}}
