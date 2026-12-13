@@ -166,7 +166,26 @@
 @media (max-width: 1050px) { #collections { grid-template-columns: repeat(3,minmax(0,1fr)); } }
 @media (max-width: 780px) { #collections { grid-template-columns: repeat(2,minmax(0,1fr)); max-width: 680px; } }
 @media (max-width: 420px) { #collections { grid-template-columns: minmax(0,1fr); max-width: 440px; } }
-</style><link rel="stylesheet" href="/assets/cove-review.css"></head>
+</style><link rel="stylesheet" href="/assets/cove-review.css"><style>
+.bookshop-studio .hero {
+ background:#19363b url('/assets/cabin-cove.webp') center -2vw / 100% auto no-repeat;
+ min-height:calc(27vw + 3.85rem); padding:7.9vw 0 4rem 10.3%;
+}
+.bookshop-studio .hero::before {background:none}
+.bookshop-studio .hero::after {box-shadow:0 -4px 14px #28170855}
+.bookshop-studio .hero-copy {max-width:24vw}
+.bookshop-studio .hero h1 {font-size:2.78vw;line-height:1.02}
+.hero-copy .rule {margin:1vw 0;width:6vw}
+.hero-copy .cta {font-size:max(16px,1.5vw);padding:.62vw 1.25vw}
+@media(max-width:740px){
+ .bookshop-studio .hero {padding:1.3rem 5% calc(46vw + 3.85rem);background-size:158% auto;background-position:right bottom 1rem;text-align:center}
+ .bookshop-studio .hero::before {background:linear-gradient(#19363b calc(100% - 47vw - 3.85rem),transparent calc(100% - 36vw - 3.85rem))}
+ .bookshop-studio .hero-copy {max-width:none}
+ .bookshop-studio .hero h1 {font-size:clamp(1.6rem,6vw,2.1rem);text-wrap:balance}
+ .hero-copy .rule {display:none}
+ .hero-copy .cta {margin-top:1rem;padding:.65rem 1.2rem}
+}
+</style></head>
 <body class="bookshop-studio">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header otc-home-header"><a class="wordmark" href="https://opentheorycove.com/"><svg aria-hidden="true" class="cove-symbol" width="48" height="44" viewBox="0 0 56 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="14" r="7" fill="#efb979" stroke="none"/><path stroke="#efb979" d="M28 2v2M16 6l2 2M40 6l-2 2M12 14h4M40 14h4"/><path d="M28 27Q19 18 4 19v18q14-1 24 7 10-8 24-7V19Q37 18 28 27v17"/><path stroke="#85d7c5" d="M9 26q8 0 14 4m10 0q6-4 14-4M9 32q8 0 14 4m10 0q6-4 14-4"/></svg><span>Open Theory Cove</span></a><div class="otc-right"><nav aria-label="Main navigation" class="otc-shop-nav">
