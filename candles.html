@@ -91,7 +91,16 @@
 #main .browse article:first-child h2{text-align:center}
 }
 </style>
-<style>#main .etsy-category-grid article:first-child{grid-column:auto;display:flex;background:transparent;gap:10px;overflow:visible}#main .etsy-category-grid article:first-child div{align-items:center;text-align:center;padding:0}#main .etsy-category-grid article:first-child h2{text-align:center;font:normal 21px/1.2 Georgia,serif}</style></head>
+<style>#main .etsy-category-grid article:first-child{grid-column:auto;display:flex;background:transparent;gap:10px;overflow:visible}#main .etsy-category-grid article:first-child div{align-items:center;text-align:center;padding:0}#main .etsy-category-grid article:first-child h2{text-align:center;font:normal 21px/1.2 Georgia,serif}</style><style>
+#main .browse section.etsy-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:none;align-items:stretch}
+#main .browse .etsy-category-grid article{display:flex;flex-direction:column;grid-column:auto;box-sizing:border-box;min-width:0;gap:10px;border:1px solid #cdbc9f;border-radius:12px;overflow:hidden;background:#fffaf1;padding:0 0 16px}
+#main .browse .etsy-category-grid article>a:first-child{display:block;width:100%}
+#main .browse .etsy-category-grid article img{width:100%;height:auto;display:block;aspect-ratio:1;object-fit:contain;border-radius:0}
+#main .browse .etsy-category-grid article>div{padding:2px 10px 0;align-items:center;text-align:center;gap:6px}
+#main .browse .etsy-category-grid article h2{font:normal 21px/1.2 Georgia,serif;text-align:center;flex:1;margin:0}
+@media(max-width:740px){#main .browse section.etsy-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#main .browse .etsy-category-grid article h2{font-size:18px}}
+@media(max-width:480px){#main .browse section.etsy-category-grid{grid-template-columns:1fr;max-width:380px;margin:auto}}
+</style></head>
 <body class="bookshop-studio workshop-inner"><a class="skip" href="#main">Skip to content</a>
 <header class="site-header otc-home-header"><a class="wordmark" href="https://opentheorycove.com/"><svg aria-hidden="true" class="cove-symbol" width="48" height="44" viewBox="0 0 56 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="14" r="7" fill="#efb979" stroke="none"/><path stroke="#efb979" d="M28 2v2M16 6l2 2M40 6l-2 2M12 14h4M40 14h4"/><path d="M28 27Q19 18 4 19v18q14-1 24 7 10-8 24-7V19Q37 18 28 27v17"/><path stroke="#85d7c5" d="M9 26q8 0 14 4m10 0q6-4 14-4M9 32q8 0 14 4m10 0q6-4 14-4"/></svg><span>Open Theory Cove</span></a><div class="otc-right"><nav aria-label="Main navigation" class="otc-shop-nav">
 <details class="otc-menu"><summary>Books &amp; Journals</summary><div class="otc-dropdown"><a href="/books.html">Books</a><a href="/journals.html">All Journals</a><a href="/personalized-journals.html">Personalized Journals</a><a href="/sketchbooks.html">Sketchbooks</a><a href="/genealogy.html">Genealogy &amp; Family History</a><a href="/planners-logbooks.html">Planners &amp; Logbooks</a></div></details>
@@ -114,7 +123,7 @@
 <div class="apparel-rule" aria-hidden="true">✦</div>
 <div class="browse"><nav aria-label="Shop by category">
 <b>Shop by category</b>
-<a href="apparel.html">Apparel &amp; More (12)</a>
+<a href="apparel.html">All Categories (12)</a>
 <a href="apparel.html#t-shirts">T-Shirts (1)</a>
 <a href="apparel.html#hoodies-jackets">Hoodies &amp; Jackets (3)</a>
 <a href="shoes-sandals.html">Shoes &amp; Sandals (3)</a>
