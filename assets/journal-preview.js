@@ -1,4 +1,5 @@
 (()=>{
+ if(document.querySelector('dialog.otc-pages'))return;
  const images=[...document.querySelectorAll('main :is(.download-grid,.slovak-grid,.journal-interior,.journal-visuals,[id$="look-inside"],#printable-preview) img')].filter(img=>!img.closest('dialog,button'));
  if(!images.length||!window.HTMLDialogElement)return;
  const style=document.createElement('style');
