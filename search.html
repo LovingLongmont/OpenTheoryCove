@@ -49,10 +49,13 @@
 
 #main .cove-guide,#main .search-hero,#main .results{width:min(92%,900px);margin:0 auto;box-sizing:border-box}
 #main .cove-guide{padding:30px 0 15px}
-#main .search-hero{background:#eef5f2;border:1px solid #cddfd8;border-radius:16px;padding:clamp(16px,3vw,28px);text-align:left}
+#main .search-hero{background:transparent;border:0;box-shadow:none;padding:12px 0 0;text-align:center}
 #main .search-box{max-width:none;margin:0;display:flex;flex-wrap:wrap}
 #main .search-box input{min-width:0;flex:1 1 220px;border:1px solid #83a59e;border-radius:9px;background:white;font-size:17px}
 #main .search-box button{flex:1 1 110px;max-width:160px}
+#main .search-box label.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#main .search-hero .suggest{justify-content:center}
+@media(max-width:600px){#main .search-box input,#main .search-box button{flex:0 0 auto;width:100%;max-width:none;box-sizing:border-box}}
 #main .search-note{margin:14px 0 0}
 #main .suggest{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
 #main .suggest a,#main .suggest button{border:1px solid #aac7bf;background:white;color:#154b48;border-radius:24px;padding:7px 14px;font:inherit;cursor:pointer}
