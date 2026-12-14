@@ -38,3 +38,5 @@
 @media(max-width:800px){#main.listing .storygrid{grid-template-columns:repeat(2,minmax(0,1fr))}#main.listing .feature a div{padding:24px}}
 @media(max-width:620px){#main.stories{font-size:18px}#main.listing .storygrid,#main.listing .feature a{grid-template-columns:1fr}#main.listing .feature img{height:auto;aspect-ratio:1.7;min-height:0}#main.listing nav{gap:4px 16px}#main.reading .leadphoto{aspect-ratio:1.8}#main.reading .recommend{grid-template-columns:70px 1fr;gap:14px;padding:15px}#main.reading .byline{font-size:16px}#main.reading .prose :is(.check-grid,.journal-title-ideas){grid-template-columns:1fr}}
 body.bookshop-studio:has(#main.stories){background:#faf6ed}#main.stories .prose li{font:inherit;margin-bottom:.5em}#main.stories .prose .toc{position:static;text-align:left}#main.stories .prose .toc a{white-space:normal}
+
+#main.stories.reading img.leadphoto{width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain}
