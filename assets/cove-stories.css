@@ -25,7 +25,7 @@
 #main.listing .feature a div{padding:30px 40px}
 #main.listing .feature h2{font-size:28px}
 #main.listing .feature p{font-size:20px;margin-bottom:18px}
-#main.reading .leadphoto{aspect-ratio:3.14;margin:18px 0 24px}
+
 #main.reading .prose :is(h2,h3){margin-top:28px}
 #main.reading :is(.quick,.quick-answer,.exercise,.prompt,.article-note,blockquote,.recommend,.toc){background:#e6eee3;padding:22px;margin:24px 0;border:none;border-radius:10px;display:block}
 #main.reading .prose :is(.toc,.exercise,.quick)>:first-child{margin-top:0}
@@ -36,7 +36,16 @@
 #main.reading .shoplink{display:inline-block;padding:12px 18px;border-radius:6px;background:#225d51;color:white;text-decoration:none}
 #main.reading .shoplink:hover{background:#123e38}
 @media(max-width:800px){#main.listing .storygrid{grid-template-columns:repeat(2,minmax(0,1fr))}#main.listing .feature a div{padding:24px}}
-@media(max-width:620px){#main.stories{font-size:18px}#main.listing .storygrid,#main.listing .feature a{grid-template-columns:1fr}#main.listing .feature img{height:auto;aspect-ratio:1.7;min-height:0}#main.listing nav{gap:4px 16px}#main.reading .leadphoto{aspect-ratio:1.8}#main.reading .recommend{grid-template-columns:70px 1fr;gap:14px;padding:15px}#main.reading .byline{font-size:16px}#main.reading .prose :is(.check-grid,.journal-title-ideas){grid-template-columns:1fr}}
+@media(max-width:620px){#main.stories{font-size:18px}#main.listing .storygrid,#main.listing .feature a{grid-template-columns:1fr}#main.listing .feature img{height:auto;aspect-ratio:1.7;min-height:0}#main.listing nav{gap:4px 16px}#main.reading .recommend{grid-template-columns:70px 1fr;gap:14px;padding:15px}#main.reading .byline{font-size:16px}#main.reading .prose :is(.check-grid,.journal-title-ideas){grid-template-columns:1fr}}
 body.bookshop-studio:has(#main.stories){background:#faf6ed}#main.stories .prose li{font:inherit;margin-bottom:.5em}#main.stories .prose .toc{position:static;text-align:left}#main.stories .prose .toc a{white-space:normal}
 
-#main.stories.reading img.leadphoto{width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain}
+/* Article layout B */
+#main.stories.reading article{display:flow-root}
+#main.stories.reading h1{font-size:clamp(33px,4vw,44px)}
+#main.stories.reading .byline{font-size:17px}
+#main.stories.reading img.leadphoto{float:left;width:min(240px,40%);height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;margin:6px 25px 14px 0}
+#main.stories.reading .prose :is(.quick,.quick-answer,.exercise,.prompt,.article-note,blockquote,.recommend,.toc,h2,h3,ol,ul){clear:both}
+@media(max-width:620px){
+  #main.stories.reading img.leadphoto{width:min(240px,36%);margin:5px 14px 9px 0}
+  #main.stories.reading h1{font-size:30px}
+}
