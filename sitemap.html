@@ -11,7 +11,7 @@
 <style>
 .site-map { max-width: 1180px; padding-top: 36px; padding-bottom: 72px; }
 .site-map [hidden] { display: none !important; }
-.map-tools { background: #f8f1e3; border: 1px solid #d8c6ac; border-radius: 16px; padding: clamp(18px, 3vw, 32px); margin-bottom: 28px; }
+
 .map-tools label { display: block; margin-bottom: 8px; font-weight: 700; color: #183d40; }
 .map-search { display: flex; flex-wrap: wrap; gap: 8px; }
 .map-search input { flex: 1 1 230px; min-width: 0; font: inherit; padding: 11px 14px; border: 1px solid #8f9c92; border-radius: 7px; background: #fffdf8; color: #183d40; }
@@ -76,7 +76,9 @@
 <style id="otc-search-alignment">@media(min-width:901px){.bookshop-studio .otc-home-header .otc-right{width:max-content;max-width:100%;justify-self:end;grid-template-columns:minmax(0,1fr)}.bookshop-studio .otc-home-header .otc-lower{width:100%;min-width:0}.bookshop-studio .otc-home-header .otc-lower form{max-width:none;min-width:0}.bookshop-studio .otc-home-header .otc-lower .studio-social{flex-shrink:0}}</style><!-- OTC NAV STYLE END --><link rel="stylesheet" href="/assets/cove-review.css"><link rel="stylesheet" href="/assets/plain-intros.css"><link rel="stylesheet" href="/assets/woodland-strip.css">
 <style>
 
-#main .map-tools{padding:clamp(14px,3vw,26px);background:#edf5f1;border:1px solid #cbded6;border-radius:16px;margin:0 0 24px}
+#main .map-tools{padding:0;background:transparent;border:0;box-shadow:none;margin:0 0 24px}
+#main .map-wolf{display:block;width:min(225px,55%);height:auto;margin:0 auto 14px}
+@media(max-width:760px){#main .map-wolf{width:min(155px,55%)}}
 #main .map-search input{min-width:0;font-size:17px;background:white}
 #main .map-jump{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 0;padding:0}
 #main .map-jump a{padding:8px 14px;border:1px solid #aac7bf;border-radius:24px;background:white;color:#154b48;text-decoration:none}
@@ -110,7 +112,7 @@
 <main id="main">
 
 <div class="container site-map">
-<div class="cove-guide"><h1 class="plain-title">Site Map</h1><p>Browse the sections below or type part of a page name to narrow the list. Select any title to open that page.</p></div><div class="map-tools">
+<div class="cove-guide"><h1 class="plain-title">Site Map</h1><p>Browse the sections below or type part of a page name to narrow the list. Select any title to open that page.</p></div><img class="map-wolf" src="/assets/sitemap-wolf.webp" width="660" height="440" alt=""><div class="map-tools">
 <div class="map-filter" role="search" aria-label="Filter the site map" hidden>
 <label for="map-search">Find a page by name</label>
 <div class="map-search"><input id="map-search" type="search" placeholder="Try black cat, CoveScapes, or genealogy"><button id="map-clear" type="button" hidden>Clear search</button></div>
