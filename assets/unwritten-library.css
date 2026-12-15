@@ -11,3 +11,7 @@
 @media(max-width:520px){.ul-intro{grid-template-columns:1fr}.ul-intro .ul-author{flex-direction:row;text-align:left}.ul-intro .ul-author img{width:4rem;height:4rem}}
 
 .ul-illustration{margin:1.35rem 0 0}.ul-illustration img,.ul-entry-image img{display:block;width:100%;height:auto;border-radius:.45rem}.ul-entry{display:grid;grid-template-columns:minmax(6rem,9.5rem) 1fr;align-items:center;gap:1.05rem}.ul-entry-image{display:block}.ul-entry:not(:has(.ul-entry-image)){display:block}@media(max-width:520px){.ul-entry{grid-template-columns:minmax(4.5rem,25%) 1fr;gap:.65rem;padding:.8rem}.ul-entry h3{font-size:1.12rem}.ul-entry p{font-size:.88rem}}
+
+/* The same fictional author portrait is used in the archive and every byline. */
+.ul-author img{border-radius:50%;object-fit:cover;aspect-ratio:1}
+.ul-entry-image img{height:auto;aspect-ratio:1;object-fit:contain}
