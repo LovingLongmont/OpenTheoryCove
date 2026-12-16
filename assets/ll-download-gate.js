@@ -41,7 +41,9 @@ dialog.addEventListener("close",()=>{body.replaceChildren();iframe=null;selected
 document.querySelectorAll("[data-ll-download]").forEach(a=>{
  a.addEventListener("click",event=>{
   const edition=a.dataset.llDownload;if(!Object.hasOwn(files,edition))return;
-  event.preventDefault();if(!dialog.open)open(edition,a);
+  event.preventDefault();
+  if(source==="opentheorycove.com"){if(!window.otcDownloadAccess?.()){location.assign("/digital-downloads.html?download=loving-longmont#journal-signup");return;}const link=document.createElement("a");link.href="/downloads/"+files[edition][1];link.download=files[edition][1].split("?")[0];track("loving_longmont_download",edition);document.body.append(link);link.click();link.remove();return;}
+  if(!dialog.open)open(edition,a);
  });
 });
 window.addEventListener("message",event=>{

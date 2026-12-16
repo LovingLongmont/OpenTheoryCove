@@ -10,6 +10,7 @@ if (signup) {
     }
     if (message?.event !== 'Tally.FormSubmitted' || message.payload?.formId !== '2jAQAb') return;
 
+    if(!window.otcGrantDownloadAccess?.()){alert("Please allow browser storage to access the downloads.");return;}
     const panel=signup.closest('#journal-signup');
     const wantsLongmont=panel?.dataset.category ? panel.dataset.category==='loving-longmont-start-page' : defaultLongmont;
     const selected=panel?.dataset.selected || '';
