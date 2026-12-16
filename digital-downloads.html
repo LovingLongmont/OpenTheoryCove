@@ -68,7 +68,7 @@
  <p>Choose which collection to open first. After you submit the form, you’ll have access to both.</p>
  <nav aria-label="Free download categories">
  <a href="#journal-pages"><img src="/assets/journal-pages/journal-page-01.webp" alt=""><span>Printable Journal Pages<small>15 individual PDFs</small></span></a>
- <a href="#loving-longmont-start-page"><img src="/assets/loving-longmont-start-page-mockup.webp" alt=""><span>Browser Start Pages<small>4 free ZIPs</small></span></a>
+ <a href="/loving-longmont-browser-start-page.html#choose-design"><img src="/assets/loving-longmont-start-page-mockup.webp" alt=""><span>Browser Start Pages<small>4 free ZIPs</small></span></a>
  </nav>
  <section class="ll-online-try" aria-label="Try Loving Longmont online"><h2>Try Loving Longmont online</h2><p>Use the free browser start page, explore local listings, personalize your shortcuts, and import or export your JSON backup. Your settings stay in this browser; no sign-up is needed to try it.</p><div class="ll-online-try-links"><a class="get-file" href="/try-loving-longmont.html">Try the Loving Longmont start page</a><a class="get-file" href="/loving-longmont-browser-start-page.html#choose-design">Choose from four free designs</a></div></section>
  <section id="journal-signup"><h2>Access the free downloads</h2>
@@ -82,6 +82,7 @@
  function select(){
    const longmont=location.hash==='#loving-longmont-start-page' ||
      (location.hash!=='#journal-pages' && new URLSearchParams(location.search).get('download')==='loving-longmont');
+   if(longmont){location.replace('/loving-longmont-browser-start-page.html#choose-design');return;}
    form.dataset.category=longmont?'loving-longmont-start-page':'journal-pages';
    cards.forEach(card=>{
      const active=card.hash==='#'+form.dataset.category;
