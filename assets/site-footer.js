@@ -1,3 +1,11 @@
+// Older pages embed the original two-blog menu in their headers.
+document.querySelectorAll('details.otc-menu').forEach(menu => {
+  const blog = menu.querySelector('a[href="/blog.html"]');
+  if (blog && menu.querySelector('summary')?.textContent.trim() === 'Blog') {
+    blog.textContent = 'Blog';
+    menu.replaceWith(blog);
+  }
+});
 (() => {
   const footer = document.getElementById('otc-shared-footer');
   if (!footer) return;
