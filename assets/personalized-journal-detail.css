@@ -50,3 +50,17 @@
   .journal-visuals { grid-template-columns: 1fr; max-width: 490px; }
   .journal-interior img { max-width: 320px; }
 }
+
+/* Compact personalized product layout: preserve personalization and order instructions. */
+.journal-detail{padding-top:1rem;padding-bottom:1.25rem}
+.journal-detail .journal-crumb{margin-bottom:.8rem}
+.journal-detail .journal-hero{align-items:start;gap:clamp(1rem,3vw,3rem)}
+.journal-detail .journal-intro h1{margin-bottom:.75rem}
+.journal-detail .journal-information{margin-top:1.25rem;padding-top:1rem}
+.journal-detail .journal-visuals{align-items:start;gap:1rem}
+.journal-detail .journal-interior{margin-top:1rem;padding:1rem}
+.journal-detail .journal-more{display:none}
+body:has(.journal-detail) #otc-shared-footer{padding-top:12px}
+body:has(.journal-detail) #otc-shared-footer .otcf-grid{margin-top:12px}
+@media(max-width:700px){.journal-detail .journal-hero,.journal-detail .journal-interior{gap:.85rem}.journal-detail .journal-visuals{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none;gap:.85rem}}
+@media(max-width:420px){.journal-detail .journal-visuals{grid-template-columns:1fr;max-width:360px}}
