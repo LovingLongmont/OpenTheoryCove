@@ -15,3 +15,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 ## 2026-12-28
 - Restored 29 year-round CoveScapes product mockups across the homepage, product pages, catalog directories, enlarged previews, and affected blog and social-share imagery. Removed the expired Christmas sale and Santa artwork; preserved holiday-themed merchandise and original seasonal assets for reuse.
 - Static audit checked matching mockups and local asset existence; preview markup was reviewed. Local browser rendering was unavailable.
+
+- Added five December 24–28 articles to the blog with category filtering, original feature artwork, article metadata, related links and sitemap entries.
