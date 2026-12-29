@@ -1,14 +1,7 @@
 # Current technical handoff — Open Theory Cove
 
-Date: 2026-12-19
+Date: 2026-12-28
 
-- Initialized shared technical project-memory files: `AGENTS.md`, `PROJECT.md`, `DECISIONS.md`, `TODO.md`, `CHANGELOG.md`, `HANDOFF.md` and `CLAUDE.md`.
-- Preserved the existing external-link instructions; documented currently observed site paths and safe collaboration rules.
-- Scope: documentation only; no runtime files or website behavior intentionally changed. No new service or paid dependency added.
-- Next session: read the instructions, check the latest branch state and specific authorized request, then update the relevant memory files after meaningful work. No confidential plans are stored here.
-
-Replace this short handoff after meaningful work with date, scope, affected paths, validation performed/not performed, remaining checks, and any authorized non-confidential next step.
-
-2026-12-19 — Load the browser exclusion check before GA4 and assets/contact-clicks.js on public pages. Use analytics-preferences.html per browser. Verify website_click, phone_click, email_click and directions_click in GA4 after rollout.
-
-2026-12-20 — Removed the noindex browser start page from `sitemap.xml`. Kept the page and download links intact; verify the deployed sitemap before requesting search-engine recrawl.
+- Restored year-round imagery and gift copy across CoveScapes products and directories; removed expired homepage and catalog holiday promotions and updated affected blog thumbnails.
+- Retained original holiday assets, actual themed products, shop links, downloads, navigation, and analytics. Removed duplicate identical mockups from product galleries where applicable.
+- Static audit verified 29 consistent product mockup references and local image files. Local browser executable was unavailable; verify desktop/mobile on the public site after deployment.

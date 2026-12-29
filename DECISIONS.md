@@ -10,3 +10,5 @@ Public, durable technical decisions only. For each new entry record date, decisi
 - Shared navigation is synchronized using the existing script/workflow; do not create competing implementations.
 
 2026-12-19 — Load the browser exclusion check before GA4 and assets/contact-clicks.js on public pages. Use analytics-preferences.html per browser. Verify website_click, phone_click, email_click and directions_click in GA4 after rollout.
+
+2026-12-28 — Use each CoveScapes product’s regular mockup as the static default in both catalog and product markup, without relying on the date-triggered Christmas image swap. Keep existing seasonal assets unreferenced for future reuse.

@@ -11,3 +11,7 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-20
 - Removed the intentionally noindex Loving Longmont browser start page from the XML sitemap; the page and download behavior remain unchanged.
+
+## 2026-12-28
+- Restored 29 year-round CoveScapes product mockups across the homepage, product pages, catalog directories, enlarged previews, and affected blog and social-share imagery. Removed the expired Christmas sale and Santa artwork; preserved holiday-themed merchandise and original seasonal assets for reuse.
+- Static audit checked matching mockups and local asset existence; preview markup was reviewed. Local browser rendering was unavailable.
