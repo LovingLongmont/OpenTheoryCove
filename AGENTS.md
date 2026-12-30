@@ -23,3 +23,7 @@ For all website pages and templates in this repository:
 - Preserve working downloads, ZIP contents, download form behavior, analytics events and any payment/shop links. Test without initiating purchases or submitting real personal information.
 - Retain established product naming, and keep approved product assets, book credits and rights information intact.
 - Use photo-realistic, naturally posed imagery where appropriate; do not claim unverified rights or features.
+
+## 2026-12-30 — Network-wide public search
+- General search forms route title/topic queries to `https://lovingcolorado.org/search.html?q=…`; dedicated local directory/category filters remain local. Existing query links are handled without losing search terms. The centralized search includes this site's public sitemap pages. When adding/updating public content or a sitemap, refresh Loving Colorado's `assets/network-search-index.json` using the refresh script or equivalent verified metadata. Never index noindex, archive, private upgrade or preview pages.
+- Shared search routing syntax checked; use the central search to verify the published site after deployment.
